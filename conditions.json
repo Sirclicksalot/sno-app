@@ -14,7 +14,8 @@
     "src": "NOAA NOHRSC",
     "id": "TIM59_MADIS",
     "elevFt": 5889,
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "region": "Northwest"
    }
   },
   "Mt. Hood Meadows": {
@@ -29,7 +30,8 @@
     "src": "NOAA NOHRSC",
     "id": "MHM54_MADIS",
     "elevFt": 5390,
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "region": "Northwest"
    }
   },
   "Mt. Washington Alpine Resort": {
@@ -106,7 +108,8 @@
     "src": "NOAA NOHRSC",
     "id": "WHPW1",
     "elevFt": 4469,
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "region": "Northwest"
    }
   },
   "Mt. Hood Skibowl": {
@@ -121,7 +124,8 @@
     "src": "NOAA NOHRSC",
     "id": "GVT50_MADIS",
     "elevFt": 4990,
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "region": "Northwest"
    }
   },
   "Manning Park Resort": {
@@ -144,7 +148,8 @@
     "src": "NOAA NOHRSC",
     "id": "REDO3",
     "elevFt": 4416,
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "region": "Northwest"
    }
   },
   "Apex Mountain": {
@@ -182,7 +187,8 @@
     "src": "NOAA NOHRSC",
     "id": "HDBTB_MADIS",
     "elevFt": 5052,
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "region": "Northwest"
    }
   },
   "Sasquatch Mountain": {
@@ -220,7 +226,8 @@
     "src": "NOAA NOHRSC",
     "id": "MSR52_MADIS",
     "elevFt": 5213,
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "region": "Northwest"
    }
   },
   "49 Degrees North": {
@@ -252,7 +259,15 @@
    "lifts": null,
    "runs": null,
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 22,
+    "station": "Sand Flat (nearby)",
+    "src": "NOAA NOHRSC",
+    "id": "SDFC1",
+    "elevFt": 6827,
+    "date": "2026-12-14",
+    "region": "Western_Coastal"
+   }
   },
   "Hurricane Ridge": {
    "status": "No report",
@@ -266,7 +281,8 @@
     "src": "NOAA NOHRSC",
     "id": "HUR53_MADIS",
     "elevFt": 5253,
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "region": "Northwest"
    }
   },
   "Leavenworth Ski Hill": {
@@ -281,7 +297,8 @@
     "src": "NOAA NOHRSC",
     "id": "LVN11_MADIS",
     "elevFt": 1178,
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "region": "Northwest"
    }
   },
   "Loup Loup Ski Bowl": {
@@ -296,7 +313,8 @@
     "src": "NOAA NOHRSC",
     "id": "MUKW1",
     "elevFt": 4462,
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "region": "Northwest"
    }
   },
   "Little Ski Hill": {
@@ -334,7 +352,8 @@
     "src": "NOAA NOHRSC",
     "id": "CMT46_MADIS",
     "elevFt": 4646,
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "region": "Northwest"
    }
   },
   "Mt. Bachelor": {
@@ -357,7 +376,8 @@
     "src": "NOAA NOHRSC",
     "id": "ALP44_MADIS",
     "elevFt": 4360,
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "region": "Northwest"
    }
   },
   "The Summit at Snoqualmie": {
@@ -372,7 +392,8 @@
     "src": "NOAA NOHRSC",
     "id": "ESS38_MADIS",
     "elevFt": 3789,
-    "date": "2026-12-13"
+    "date": "2026-12-13",
+    "region": "Northwest"
    }
   },
   "Stevens Pass": {
@@ -387,7 +408,8 @@
     "src": "NOAA NOHRSC",
     "id": "STS40_MADIS",
     "elevFt": 3980,
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "region": "Northwest"
    }
   },
   "Schweitzer": {
@@ -490,7 +512,15 @@
    "lifts": "2/4",
    "runs": null,
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 19,
+    "station": "Magic Mountain",
+    "src": "NOAA NOHRSC",
+    "id": "MGMI1",
+    "elevFt": 6985,
+    "date": "2026-12-14",
+    "region": "Intermountains"
+   }
   },
   "Pebble Creek": {
    "status": "Opens Dec 18 (projected)",
@@ -498,7 +528,15 @@
    "lifts": null,
    "runs": null,
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 12,
+    "station": "Pebble Creek",
+    "src": "NOAA NOHRSC",
+    "id": "PEBI1",
+    "elevFt": 6558,
+    "date": "2026-12-14",
+    "region": "Great_Basin"
+   }
   },
   "Pomerelle": {
    "status": "Temporarily closed",
@@ -506,7 +544,15 @@
    "lifts": "0/3",
    "runs": "0/32",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 16,
+    "station": "Howell Canyon",
+    "src": "NOAA NOHRSC",
+    "id": "HWCI1",
+    "elevFt": 8005,
+    "date": "2026-12-14",
+    "region": "Intermountains"
+   }
   },
   "Soldier Mountain": {
    "status": "Opens Dec 18 (projected)",
@@ -514,7 +560,14 @@
    "lifts": null,
    "runs": null,
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 1,
+    "station": "Soldier R.S.",
+    "src": "USDA SNOTEL",
+    "id": "769:ID:SNTL",
+    "elevFt": 5780,
+    "date": "2026-12-13"
+   }
   },
   "Lost Trail Powder Mountain": {
    "status": "Temporarily closed",
@@ -522,7 +575,15 @@
    "lifts": "0/5",
    "runs": "0/69",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 26,
+    "station": "Saddle Mtn.",
+    "src": "NOAA NOHRSC",
+    "id": "SDMM8",
+    "elevFt": 7897,
+    "date": "2026-12-14",
+    "region": "Northern_Rockies"
+   }
   },
   "Red Lodge Mountain": {
    "status": "Open",
@@ -538,7 +599,15 @@
    "lifts": null,
    "runs": null,
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 14,
+    "station": "Deadman Creek (nearby)",
+    "src": "NOAA NOHRSC",
+    "id": "DDMM8",
+    "elevFt": 6476,
+    "date": "2026-12-14",
+    "region": "Northern_Rockies"
+   }
   },
   "Blacktail Mountain": {
    "status": "Temporarily closed",
@@ -546,7 +615,15 @@
    "lifts": "0/4",
    "runs": "0/27",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 15,
+    "station": "Blacktail",
+    "src": "NOAA NOHRSC",
+    "id": "BLTM8",
+    "elevFt": 5541,
+    "date": "2026-12-14",
+    "region": "Northern_Rockies"
+   }
   },
   "Big Sky": {
    "status": "Open",
@@ -554,7 +631,15 @@
    "lifts": null,
    "runs": "201/320",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 28,
+    "station": "Lone Mountain",
+    "src": "NOAA NOHRSC",
+    "id": "BSKM8",
+    "elevFt": 8839,
+    "date": "2026-12-14",
+    "region": "Northern_Rockies"
+   }
   },
   "Bear Valley": {
    "status": "Temporarily closed",
@@ -562,7 +647,15 @@
    "lifts": "0/10",
    "runs": "0/103",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 33,
+    "station": "Stanislaus Meadow (nearby)",
+    "src": "NOAA NOHRSC",
+    "id": "SLMC1",
+    "elevFt": 7740,
+    "date": "2026-12-14",
+    "region": "Sierra_Nevada"
+   }
   },
   "China Peak": {
    "status": "Temporarily closed",
@@ -570,7 +663,15 @@
    "lifts": "0/11",
    "runs": "0/54",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 15,
+    "station": "Huntington Lake",
+    "src": "NOAA NOHRSC",
+    "id": "HNTC1",
+    "elevFt": 7064,
+    "date": "2026-12-14",
+    "region": "Sierras"
+   }
   },
   "Dodge Ridge": {
    "status": "Temporarily closed",
@@ -578,7 +679,15 @@
    "lifts": "6/11",
    "runs": "65/71",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 39,
+    "station": "Gianelli Meadow (nearby)",
+    "src": "NOAA NOHRSC",
+    "id": "GNLC1",
+    "elevFt": 8425,
+    "date": "2026-12-14",
+    "region": "Sierra_Nevada"
+   }
   },
   "Donner Ski Ranch": {
    "status": "Temporarily closed",
@@ -586,7 +695,15 @@
    "lifts": "0/8",
    "runs": "0/52",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 23,
+    "station": "CSS Lab (Donner Pass)",
+    "src": "NOAA NOHRSC",
+    "id": "CSSC1",
+    "elevFt": 6900,
+    "date": "2026-12-14",
+    "region": "Sierra_Nevada"
+   }
   },
   "Mountain High": {
    "status": "Open",
@@ -602,7 +719,15 @@
    "lifts": "5/14",
    "runs": "26/49",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 22,
+    "station": "Echo Peak",
+    "src": "NOAA NOHRSC",
+    "id": "ECOC1",
+    "elevFt": 7651,
+    "date": "2026-12-14",
+    "region": "Sierra_Nevada"
+   }
   },
   "Palisades Tahoe": {
    "status": "Open",
@@ -610,7 +735,15 @@
    "lifts": "19/39",
    "runs": "103/296",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 29,
+    "station": "Palisades Tahoe",
+    "src": "NOAA NOHRSC",
+    "id": "SQWC1",
+    "elevFt": 7963,
+    "date": "2026-12-14",
+    "region": "Sierra_Nevada"
+   }
   },
   "Mammoth Mountain": {
    "status": "Open",
@@ -634,7 +767,15 @@
    "lifts": null,
    "runs": "10/26",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 2,
+    "station": "Yellow Post",
+    "src": "NOAA NOHRSC",
+    "id": "C3YLP_MADIS",
+    "elevFt": 7759,
+    "date": "2026-12-14",
+    "region": "Southwest"
+   }
   },
   "Snow Summit": {
    "status": "Open",
@@ -642,7 +783,15 @@
    "lifts": null,
    "runs": "8/33",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 2,
+    "station": "Yellow Post",
+    "src": "NOAA NOHRSC",
+    "id": "C3YLP_MADIS",
+    "elevFt": 7759,
+    "date": "2026-12-14",
+    "region": "Southwest"
+   }
   },
   "Snow Valley": {
    "status": "Open",
@@ -658,7 +807,15 @@
    "lifts": "16/27",
    "runs": "30/111",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 14,
+    "station": "Heavenly Valley",
+    "src": "NOAA NOHRSC",
+    "id": "HVNC1",
+    "elevFt": 8573,
+    "date": "2026-12-14",
+    "region": "Sierras"
+   }
   },
   "Northstar California": {
    "status": "Open",
@@ -666,7 +823,15 @@
    "lifts": "10/20",
    "runs": "68/100",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 11,
+    "station": "Truckee #2 (nearby)",
+    "src": "NOAA NOHRSC",
+    "id": "TRUC1",
+    "elevFt": 6516,
+    "date": "2026-12-14",
+    "region": "Sierra_Nevada"
+   }
   },
   "Kirkwood": {
    "status": "Open",
@@ -674,7 +839,15 @@
    "lifts": "12/13",
    "runs": "83/84",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 26,
+    "station": "Carson Pass (nearby)",
+    "src": "NOAA NOHRSC",
+    "id": "CXSC1",
+    "elevFt": 8524,
+    "date": "2026-12-14",
+    "region": "Sierra_Nevada"
+   }
   },
   "Beaver Mountain": {
    "status": "Open",
@@ -682,7 +855,14 @@
    "lifts": "6/6",
    "runs": "46/48",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 38,
+    "station": "Tony Grove Lake (nearby)",
+    "src": "USDA SNOTEL",
+    "id": "823:UT:SNTL",
+    "elevFt": 8450,
+    "date": "2026-12-13"
+   }
   },
   "Cherry Peak": {
    "status": "No report",
@@ -698,7 +878,15 @@
    "lifts": null,
    "runs": null,
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 9,
+    "station": "Merchant Valley",
+    "src": "NOAA NOHRSC",
+    "id": "MVYU1",
+    "elevFt": 8747,
+    "date": "2026-12-14",
+    "region": "Southwest"
+   }
   },
   "Alta": {
    "status": "Open",
@@ -706,7 +894,14 @@
    "lifts": "5/8",
    "runs": "89/118",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 40,
+    "station": "Atwater",
+    "src": "USDA SNOTEL",
+    "id": "1308:UT:SNTL",
+    "elevFt": 8750,
+    "date": "2026-12-13"
+   }
   },
   "Snowbird": {
    "status": "Open",
@@ -714,7 +909,14 @@
    "lifts": "7/14",
    "runs": "98/149",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 36,
+    "station": "Snowbird",
+    "src": "USDA SNOTEL",
+    "id": "766:UT:SNTL",
+    "elevFt": 9170,
+    "date": "2026-12-13"
+   }
   },
   "Brighton": {
    "status": "Open",
@@ -722,7 +924,14 @@
    "lifts": "6/9",
    "runs": "52/67",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 25,
+    "station": "Brighton",
+    "src": "USDA SNOTEL",
+    "id": "366:UT:SNTL",
+    "elevFt": 8790,
+    "date": "2026-12-13"
+   }
   },
   "Solitude": {
    "status": "Open",
@@ -730,7 +939,14 @@
    "lifts": "6/8",
    "runs": "40/82",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 25,
+    "station": "Brighton (nearby)",
+    "src": "USDA SNOTEL",
+    "id": "366:UT:SNTL",
+    "elevFt": 8790,
+    "date": "2026-12-13"
+   }
   },
   "Deer Valley": {
    "status": "Open",
@@ -738,7 +954,14 @@
    "lifts": "12/32",
    "runs": "45/209",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 28,
+    "station": "Thaynes Canyon (nearby)",
+    "src": "USDA SNOTEL",
+    "id": "814:UT:SNTL",
+    "elevFt": 9260,
+    "date": "2026-12-13"
+   }
   },
   "Snowbasin": {
    "status": "Open",
@@ -754,7 +977,14 @@
    "lifts": "18/41",
    "runs": "85/349",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 28,
+    "station": "Thaynes Canyon",
+    "src": "USDA SNOTEL",
+    "id": "814:UT:SNTL",
+    "elevFt": 9260,
+    "date": "2026-12-13"
+   }
   },
   "Cuchara": {
    "status": "No report",
@@ -762,7 +992,15 @@
    "lifts": null,
    "runs": null,
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 2,
+    "station": "Apishapa (nearby)",
+    "src": "NOAA NOHRSC",
+    "id": "APSC2",
+    "elevFt": 10039,
+    "date": "2026-12-14",
+    "region": "Central_Rockies"
+   }
   },
   "Echo Mountain": {
    "status": "Opens Dec 18 (projected)",
@@ -770,7 +1008,15 @@
    "lifts": null,
    "runs": null,
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 10,
+    "station": "Echo Lake",
+    "src": "NOAA NOHRSC",
+    "id": "ECLC2",
+    "elevFt": 10669,
+    "date": "2026-12-14",
+    "region": "Central_Rockies"
+   }
   },
   "Granby Ranch": {
    "status": "Open",
@@ -778,7 +1024,15 @@
    "lifts": "3/6",
    "runs": "4/45",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 6,
+    "station": "Tabernash 2.7 NW (observer)",
+    "src": "NOAA NOHRSC",
+    "id": "CO-GR-68",
+    "elevFt": 8806,
+    "date": "2026-12-13",
+    "region": "Central_Rockies"
+   }
   },
   "Howelsen Hill": {
    "status": "Open",
@@ -786,7 +1040,15 @@
    "lifts": "2/4",
    "runs": null,
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 4,
+    "station": "Colorado Mountain College Steamboat",
+    "src": "NOAA NOHRSC",
+    "id": "C3CMC_MADIS",
+    "elevFt": 7129,
+    "date": "2026-12-14",
+    "region": "Central_Rockies"
+   }
   },
   "Kendall Mountain": {
    "status": "No report",
@@ -794,7 +1056,15 @@
    "lifts": null,
    "runs": null,
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 21,
+    "station": "Mineral Creek (nearby)",
+    "src": "NOAA NOHRSC",
+    "id": "MINC2",
+    "elevFt": 10052,
+    "date": "2026-12-14",
+    "region": "Central_Rockies"
+   }
   },
   "Loveland": {
    "status": "Open",
@@ -802,7 +1072,15 @@
    "lifts": "5/10",
    "runs": "11/94",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 15,
+    "station": "Loveland Basin",
+    "src": "NOAA NOHRSC",
+    "id": "LBAC2",
+    "elevFt": 11473,
+    "date": "2026-12-14",
+    "region": "Central_Rockies"
+   }
   },
   "Powderhorn": {
    "status": "Open",
@@ -810,7 +1088,14 @@
    "lifts": "1/5",
    "runs": "2/54",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 22,
+    "station": "Mesa Lakes",
+    "src": "USDA SNOTEL",
+    "id": "622:CO:SNTL",
+    "elevFt": 10160,
+    "date": "2026-12-13"
+   }
   },
   "Sunlight Mountain": {
    "status": "Opens Dec 18 (projected)",
@@ -826,7 +1111,15 @@
    "lifts": "4/5",
    "runs": "41/64",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 18,
+    "station": "Fremont Pass (nearby)",
+    "src": "NOAA NOHRSC",
+    "id": "FMTC2",
+    "elevFt": 11273,
+    "date": "2026-12-14",
+    "region": "Central_Rockies"
+   }
   },
   "Arapahoe Basin": {
    "status": "Open",
@@ -834,7 +1127,15 @@
    "lifts": "4/9",
    "runs": "8/147",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 15,
+    "station": "Grizzly Peak",
+    "src": "NOAA NOHRSC",
+    "id": "GZPC2",
+    "elevFt": 11168,
+    "date": "2026-12-14",
+    "region": "Central_Rockies"
+   }
   },
   "Aspen Snowmass": {
    "status": "Open",
@@ -842,7 +1143,15 @@
    "lifts": "22/41",
    "runs": "198/366",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 30,
+    "station": "Snowmass Ski Area Timberline (upper)",
+    "src": "NOAA NOHRSC",
+    "id": "CATLS_MADIS",
+    "elevFt": 11499,
+    "date": "2026-12-14",
+    "region": "Central_Rockies"
+   }
   },
   "Copper Mountain": {
    "status": "Open",
@@ -850,7 +1159,15 @@
    "lifts": "13/24",
    "runs": "27/150",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 13,
+    "station": "Copper Mountain",
+    "src": "NOAA NOHRSC",
+    "id": "CPMC2",
+    "elevFt": 10528,
+    "date": "2026-12-14",
+    "region": "Central_Rockies"
+   }
   },
   "Eldora": {
    "status": "Open",
@@ -858,7 +1175,15 @@
    "lifts": "8/10",
    "runs": "14/63",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 8,
+    "station": "Lake Eldora",
+    "src": "NOAA NOHRSC",
+    "id": "LELC2",
+    "elevFt": 9728,
+    "date": "2026-12-14",
+    "region": "Central_Rockies"
+   }
   },
   "Steamboat": {
    "status": "Open",
@@ -866,7 +1191,15 @@
    "lifts": "13/23",
    "runs": "25/184",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 22,
+    "station": "Dry Lake (nearby)",
+    "src": "NOAA NOHRSC",
+    "id": "DRLC2",
+    "elevFt": 8297,
+    "date": "2026-12-14",
+    "region": "Central_Rockies"
+   }
   },
   "Winter Park": {
    "status": "Open",
@@ -874,7 +1207,15 @@
    "lifts": "12/24",
    "runs": "30/171",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 13,
+    "station": "Winter Park",
+    "src": "NOAA NOHRSC",
+    "id": "WTPC2",
+    "elevFt": 10187,
+    "date": "2026-12-13",
+    "region": "Central_Rockies"
+   }
   },
   "Vail": {
    "status": "Open",
@@ -882,7 +1223,15 @@
    "lifts": "12/33",
    "runs": "76/277",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 22,
+    "station": "Vail Ski Area Mid-Mountain",
+    "src": "NOAA NOHRSC",
+    "id": "CAVMM_MADIS",
+    "elevFt": 10328,
+    "date": "2026-12-14",
+    "region": "Central_Rockies"
+   }
   },
   "Beaver Creek": {
    "status": "Open",
@@ -890,7 +1239,15 @@
    "lifts": "13/25",
    "runs": "34/173",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 13,
+    "station": "Beaver Creek Village",
+    "src": "NOAA NOHRSC",
+    "id": "BCVC2",
+    "elevFt": 8543,
+    "date": "2026-12-14",
+    "region": "Central_Rockies"
+   }
   },
   "Breckenridge": {
    "status": "Open",
@@ -898,7 +1255,14 @@
    "lifts": "22/35",
    "runs": "38/188",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 18,
+    "station": "Hoosier Pass (nearby)",
+    "src": "USDA SNOTEL",
+    "id": "531:CO:SNTL",
+    "elevFt": 11600,
+    "date": "2026-12-13"
+   }
   },
   "Keystone": {
    "status": "Open",
@@ -906,7 +1270,15 @@
    "lifts": "14/21",
    "runs": "32/140",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 15,
+    "station": "Grizzly Peak (nearby)",
+    "src": "NOAA NOHRSC",
+    "id": "GZPC2",
+    "elevFt": 11168,
+    "date": "2026-12-14",
+    "region": "Central_Rockies"
+   }
   },
   "Crested Butte": {
    "status": "Open",
@@ -914,7 +1286,15 @@
    "lifts": "6/15",
    "runs": "22/165",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 16,
+    "station": "Butte",
+    "src": "NOAA NOHRSC",
+    "id": "BUTC2",
+    "elevFt": 10230,
+    "date": "2026-12-14",
+    "region": "Central_Rockies"
+   }
   },
   "Telluride": {
    "status": "Open",
@@ -922,7 +1302,15 @@
    "lifts": "6/17",
    "runs": "15/149",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 27,
+    "station": "Telluride Ski Resort P-Basin",
+    "src": "NOAA NOHRSC",
+    "id": "CAPBA_MADIS",
+    "elevFt": 10925,
+    "date": "2026-12-14",
+    "region": "Central_Rockies"
+   }
   },
   "Antelope Butte": {
    "status": "No report",
@@ -930,7 +1318,14 @@
    "lifts": null,
    "runs": null,
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 18,
+    "station": "Shell Creek (nearby)",
+    "src": "USDA SNOTEL",
+    "id": "751:WY:SNTL",
+    "elevFt": 9570,
+    "date": "2026-12-13"
+   }
   },
   "Snow King Mountain": {
    "status": "Open",
@@ -946,7 +1341,14 @@
    "lifts": "0/2",
    "runs": "0/27",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 20,
+    "station": "Elkhart Park G.S.",
+    "src": "USDA SNOTEL",
+    "id": "468:WY:SNTL",
+    "elevFt": 9410,
+    "date": "2026-12-13"
+   }
   },
   "Jackson Hole": {
    "status": "Open",
@@ -954,7 +1356,14 @@
    "lifts": "10/13",
    "runs": "62/141",
    "note": null,
-   "measured": null
+   "measured": {
+    "in": 31,
+    "station": "Phillips Bench (nearby)",
+    "src": "USDA SNOTEL",
+    "id": "689:WY:SNTL",
+    "elevFt": 8170,
+    "date": "2026-12-13"
+   }
   },
   "Arctic Valley": {
    "status": "No report",
