@@ -1,4 +1,4 @@
-# Ski resort snow ranking
+# Winter Resort Snow Ranking
 
 Mobile web app ranking Indy Pass and Powder Alliance resorts within about 8 hours of Portland, OR by forecast snow.
 
