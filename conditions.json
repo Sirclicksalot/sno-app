@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14",
+ "asOf": "2026-12-14T17:30",
  "source": "OnTheSnow resort reports",
  "resorts": {
   "Timberline Lodge": {
@@ -60,7 +60,7 @@
    "base": 35,
    "lifts": "5/16",
    "runs": "9/119",
-   "note": "About 8.5 hr drive",
+   "note": null,
    "measured": null
   },
   "Baldy Mountain": {
@@ -76,7 +76,7 @@
    "base": 32,
    "lifts": "3/7",
    "runs": "21/59",
-   "note": "Joined Ikon for 26/27; Indy access reported unclear, confirm before going",
+   "note": "On Ikon (2-day tier) for 26/27; Indy access reported unclear, confirm before going",
    "measured": null
   },
   "Bogus Basin": {
@@ -236,7 +236,7 @@
    "base": 6,
    "lifts": "2/5",
    "runs": "12/37",
-   "note": "Base 6–28\"; report lists 2 lifts running despite closed status. About 8.5 hr drive",
+   "note": "Base 6–28\"; report lists 2 lifts running despite closed status",
    "measured": {
     "in": 32,
     "station": "Stuart Mountain (high, near summit)",
@@ -328,6 +328,152 @@
    "lifts": null,
    "runs": null,
    "note": "Location approximate",
+   "measured": null
+  },
+  "Crystal Mountain": {
+   "status": "Open",
+   "base": 17,
+   "lifts": "7/11",
+   "runs": "40/85",
+   "note": "Base 17–43\"",
+   "measured": {
+    "in": 17,
+    "station": "Crystal Base",
+    "src": "NOAA NOHRSC",
+    "id": "CMT46_MADIS",
+    "elevFt": 4646,
+    "date": "2026-12-14"
+   }
+  },
+  "Mt. Bachelor": {
+   "status": "Open",
+   "base": 22,
+   "lifts": "3/12",
+   "runs": "36/111",
+   "note": null,
+   "measured": null
+  },
+  "Alpental": {
+   "status": "Opens Dec 26 (projected)",
+   "base": null,
+   "lifts": null,
+   "runs": null,
+   "note": null,
+   "measured": {
+    "in": 29,
+    "station": "Alpental Mid-Mountain",
+    "src": "NOAA NOHRSC",
+    "id": "ALP44_MADIS",
+    "elevFt": 4360,
+    "date": "2026-12-14"
+   }
+  },
+  "The Summit at Snoqualmie": {
+   "status": "Opens Dec 16 (projected)",
+   "base": null,
+   "lifts": null,
+   "runs": null,
+   "note": null,
+   "measured": {
+    "in": 8,
+    "station": "Snoqualmie Pass East Shed",
+    "src": "NOAA NOHRSC",
+    "id": "ESS38_MADIS",
+    "elevFt": 3789,
+    "date": "2026-12-13"
+   }
+  },
+  "Stevens Pass": {
+   "status": "Open",
+   "base": 41,
+   "lifts": "2/14",
+   "runs": "14/57",
+   "note": null,
+   "measured": {
+    "in": 30,
+    "station": "Stevens Pass Schmidt Haus (base)",
+    "src": "NOAA NOHRSC",
+    "id": "STS40_MADIS",
+    "elevFt": 3980,
+    "date": "2026-12-14"
+   }
+  },
+  "Schweitzer": {
+   "status": "Open",
+   "base": 13,
+   "lifts": "5/10",
+   "runs": "34/92",
+   "note": "Base 13–34\"",
+   "measured": {
+    "in": 35,
+    "station": "Schweitzer Basin (upper)",
+    "src": "USDA SNOTEL",
+    "id": "738:ID:SNTL",
+    "elevFt": 6090,
+    "date": "2026-12-13"
+   }
+  },
+  "Sun Valley": {
+   "status": "Open",
+   "base": 28,
+   "lifts": "9/17",
+   "runs": "32/124",
+   "note": null,
+   "measured": {
+    "in": 10,
+    "station": "Chocolate Gulch",
+    "src": "USDA SNOTEL",
+    "id": "895:ID:SNTL",
+    "elevFt": 6310,
+    "date": "2026-12-13"
+   }
+  },
+  "Whistler Blackcomb": {
+   "status": "Open",
+   "base": 50,
+   "lifts": "13/26",
+   "runs": "89/295",
+   "note": null,
+   "measured": null
+  },
+  "Cypress Mountain": {
+   "status": "Opens Dec 18 (projected)",
+   "base": null,
+   "lifts": null,
+   "runs": null,
+   "note": null,
+   "measured": null
+  },
+  "Red Mountain": {
+   "status": "Open",
+   "base": 30,
+   "lifts": "6/8",
+   "runs": "68/111",
+   "note": null,
+   "measured": null
+  },
+  "Revelstoke": {
+   "status": "Open",
+   "base": 43,
+   "lifts": "4/5",
+   "runs": "20/42",
+   "note": null,
+   "measured": null
+  },
+  "Sun Peaks": {
+   "status": "Open",
+   "base": 32,
+   "lifts": "8/13",
+   "runs": "54/144",
+   "note": null,
+   "measured": null
+  },
+  "SilverStar": {
+   "status": "Open",
+   "base": 30,
+   "lifts": "4/10",
+   "runs": "42/133",
+   "note": null,
    "measured": null
   }
  },
