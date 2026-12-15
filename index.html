@@ -125,7 +125,7 @@ const R=D.r.map(r=>({...r,st:'No report',open:false,base:null,lifts:null,runs:nu
 const pct=t=>{if(!t)return null;const[a,b]=t.split('/').map(Number);return b?Math.round(a/b*100):null};
 const store=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const load=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}};
-let s=load('sno2.sort','0'),loc=load('sno2.loc','pdx'),P=load('sno2.pass',['Powder Alliance']),S=load('sno2.stat',['open']),G=load('sno2.reg',['nw']),h=0;
+let s=load('sno2.sort','0'),loc=load('sno2.loc','pdx'),P=load('sno3.pass',['Powder Alliance','Indy']),S=load('sno2.stat',['open']),G=load('sno2.reg',['nw']),h=0;
 const REG={WA:'nw',OR:'nw',ID:'nw',CA:'ca',NV:'ca',UT:'ut',CO:'co',WY:'rm',MT:'rm',AK:'ak',BC:'cn',AB:'cn'};
 const RN={nw:'Northwest',ca:'California',ut:'Utah',co:'Colorado',rm:'Wyoming & Montana',ak:'Alaska',cn:'Canada'};
 if(!O[loc])loc='pdx';
@@ -173,7 +173,7 @@ const draw=()=>{
 };
 const tog=(a,v)=>a.includes(v)?a.filter(x=>x!==v):[...a,v];
 document.querySelectorAll('#sort button').forEach(b=>b.addEventListener('click',()=>{s=b.dataset.s;store('sno2.sort',s);draw()}));
-document.querySelectorAll('#pass button').forEach(b=>b.addEventListener('click',()=>{P=tog(P,b.dataset.p);store('sno2.pass',P);draw()}));
+document.querySelectorAll('#pass button').forEach(b=>b.addEventListener('click',()=>{P=tog(P,b.dataset.p);store('sno3.pass',P);draw()}));
 document.querySelectorAll('#stat button').forEach(b=>b.addEventListener('click',()=>{S=tog(S,b.dataset.o);store('sno2.stat',S);draw()}));
 document.getElementById('loc').addEventListener('change',e=>{loc=e.target.value;store('sno2.loc',loc);draw()});
 document.querySelectorAll('#reg button').forEach(b=>b.addEventListener('click',()=>{G=tog(G,b.dataset.r);store('sno2.reg',G);draw()}));
