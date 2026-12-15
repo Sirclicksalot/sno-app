@@ -1,0 +1,195 @@
+{
+ "asOf": "2026-12-14",
+ "source": "OnTheSnow resort reports",
+ "resorts": {
+  "Timberline Lodge": {
+   "status": "Open",
+   "base": 28,
+   "lifts": "2/9",
+   "runs": "4/43",
+   "note": null
+  },
+  "Mt. Hood Meadows": {
+   "status": "Open",
+   "base": 24,
+   "lifts": "3/12",
+   "runs": "10/87",
+   "note": null
+  },
+  "Mt. Washington Alpine Resort": {
+   "status": "Open",
+   "base": 18,
+   "lifts": "8/10",
+   "runs": "8/84",
+   "note": "Drive includes a BC Ferries crossing"
+  },
+  "Brundage Mountain": {
+   "status": "Open",
+   "base": 28,
+   "lifts": "4/6",
+   "runs": "32/69",
+   "note": "Base 28–41\""
+  },
+  "Big White": {
+   "status": "Open",
+   "base": 35,
+   "lifts": "5/16",
+   "runs": "9/119",
+   "note": "About 8.5 hr drive"
+  },
+  "Baldy Mountain": {
+   "status": "Open",
+   "base": 23,
+   "lifts": "2/4",
+   "runs": "11/40",
+   "note": null
+  },
+  "Tamarack Resort": {
+   "status": "Open",
+   "base": 32,
+   "lifts": "3/7",
+   "runs": "21/59",
+   "note": "Joined Ikon for 26/27; Indy access reported unclear, confirm before going"
+  },
+  "Bogus Basin": {
+   "status": "Open",
+   "base": 21,
+   "lifts": "5/10",
+   "runs": "17/92",
+   "note": null
+  },
+  "White Pass": {
+   "status": "Temporarily closed",
+   "base": null,
+   "lifts": "0/8",
+   "runs": "0/47",
+   "note": "20\" in the last 3 days"
+  },
+  "Mt. Hood Skibowl": {
+   "status": "Opens Dec 18 (projected)",
+   "base": null,
+   "lifts": null,
+   "runs": null,
+   "note": null
+  },
+  "Manning Park Resort": {
+   "status": "Opens Dec 19 (projected)",
+   "base": null,
+   "lifts": null,
+   "runs": null,
+   "note": null
+  },
+  "Cooper Spur": {
+   "status": "Opens Dec 26 (projected)",
+   "base": null,
+   "lifts": null,
+   "runs": null,
+   "note": null
+  },
+  "Apex Mountain": {
+   "status": "Opens Dec 17 (projected)",
+   "base": null,
+   "lifts": null,
+   "runs": null,
+   "note": null
+  },
+  "Silver Mountain": {
+   "status": "Temporarily closed",
+   "base": 25,
+   "lifts": "0/7",
+   "runs": "0/81",
+   "note": null
+  },
+  "Hoodoo": {
+   "status": "Opens Dec 18 (projected)",
+   "base": null,
+   "lifts": null,
+   "runs": null,
+   "note": null
+  },
+  "Sasquatch Mountain": {
+   "status": "Opens Dec 18 (projected)",
+   "base": null,
+   "lifts": null,
+   "runs": null,
+   "note": null
+  },
+  "Bluewood": {
+   "status": "Opens Dec 18 (projected)",
+   "base": null,
+   "lifts": null,
+   "runs": null,
+   "note": null
+  },
+  "Mission Ridge": {
+   "status": "Temporarily closed",
+   "base": 12,
+   "lifts": "0/7",
+   "runs": "0/55",
+   "note": "Base 12–20\"; reportedly dropped Indy for 26/27"
+  },
+  "49 Degrees North": {
+   "status": "Temporarily closed",
+   "base": 8,
+   "lifts": "0/7",
+   "runs": "0/90",
+   "note": "Base 8–18\""
+  },
+  "Montana Snowbowl": {
+   "status": "Temporarily closed",
+   "base": 6,
+   "lifts": "2/5",
+   "runs": "12/37",
+   "note": "Base 6–28\"; report lists 2 lifts running despite closed status. About 8.5 hr drive"
+  },
+  "Mt. Shasta Ski Park": {
+   "status": "Opens Dec 18 (projected)",
+   "base": null,
+   "lifts": null,
+   "runs": null,
+   "note": null
+  },
+  "Hurricane Ridge": {
+   "status": "No report",
+   "base": null,
+   "lifts": null,
+   "runs": null,
+   "note": null
+  },
+  "Leavenworth Ski Hill": {
+   "status": "No report",
+   "base": null,
+   "lifts": null,
+   "runs": null,
+   "note": "Low elevation (~1,350 ft); forecast is mostly rain"
+  },
+  "Loup Loup Ski Bowl": {
+   "status": "No report",
+   "base": null,
+   "lifts": null,
+   "runs": null,
+   "note": null
+  },
+  "Little Ski Hill": {
+   "status": "No report",
+   "base": null,
+   "lifts": null,
+   "runs": null,
+   "note": null
+  },
+  "Murray Ski Ridge": {
+   "status": "No report",
+   "base": null,
+   "lifts": null,
+   "runs": null,
+   "note": "New Indy partner for 26/27; location approximate"
+  },
+  "Phoenix Mountain": {
+   "status": "No report",
+   "base": null,
+   "lifts": null,
+   "runs": null,
+   "note": "Location approximate"
+  }
+ }
+}

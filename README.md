@@ -3,7 +3,7 @@
 Mobile web app ranking Indy Pass and Powder Alliance resorts within about 8 hours of Portland, OR by forecast snow.
 
 - Forecasts load live from Open-Meteo (free, no key) each time the page opens; a saved snapshot shows if offline.
-- Resort status, base depth, lifts and runs are a snapshot from OnTheSnow reports (Dec 14, 2026). Edit the `D` data in `index.html` to update them.
+- Resort status, base depth, lifts and runs live in `conditions.json` (from OnTheSnow reports). A daily scheduled Claude task refreshes that file; `asOf` is the report date.
 - Drive miles are estimates from NE Portland.
 
 ## Publish on GitHub Pages
