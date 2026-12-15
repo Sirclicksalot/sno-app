@@ -7,189 +7,329 @@
    "base": 28,
    "lifts": "2/9",
    "runs": "4/43",
-   "note": null
+   "note": null,
+   "measured": {
+    "in": 28,
+    "station": "Timberline Lodge",
+    "src": "NOAA NOHRSC",
+    "id": "TIM59_MADIS",
+    "elevFt": 5889,
+    "date": "2026-12-14"
+   }
   },
   "Mt. Hood Meadows": {
    "status": "Open",
    "base": 24,
    "lifts": "3/12",
    "runs": "10/87",
-   "note": null
+   "note": null,
+   "measured": {
+    "in": 23,
+    "station": "Mt. Hood Meadows Base",
+    "src": "NOAA NOHRSC",
+    "id": "MHM54_MADIS",
+    "elevFt": 5390,
+    "date": "2026-12-14"
+   }
   },
   "Mt. Washington Alpine Resort": {
    "status": "Open",
    "base": 18,
    "lifts": "8/10",
    "runs": "8/84",
-   "note": "Drive includes a BC Ferries crossing"
+   "note": "Drive includes a BC Ferries crossing",
+   "measured": null
   },
   "Brundage Mountain": {
    "status": "Open",
    "base": 28,
    "lifts": "4/6",
    "runs": "32/69",
-   "note": "Base 28–41\""
+   "note": "Base 28–41\"",
+   "measured": {
+    "in": 36,
+    "station": "Brundage Reservoir",
+    "src": "USDA SNOTEL",
+    "id": "370:ID:SNTL",
+    "elevFt": 6280,
+    "date": "2026-12-13"
+   }
   },
   "Big White": {
    "status": "Open",
    "base": 35,
    "lifts": "5/16",
    "runs": "9/119",
-   "note": "About 8.5 hr drive"
+   "note": "About 8.5 hr drive",
+   "measured": null
   },
   "Baldy Mountain": {
    "status": "Open",
    "base": 23,
    "lifts": "2/4",
    "runs": "11/40",
-   "note": null
+   "note": null,
+   "measured": null
   },
   "Tamarack Resort": {
    "status": "Open",
    "base": 32,
    "lifts": "3/7",
    "runs": "21/59",
-   "note": "Joined Ikon for 26/27; Indy access reported unclear, confirm before going"
+   "note": "Joined Ikon for 26/27; Indy access reported unclear, confirm before going",
+   "measured": null
   },
   "Bogus Basin": {
    "status": "Open",
    "base": 21,
    "lifts": "5/10",
    "runs": "17/92",
-   "note": null
+   "note": null,
+   "measured": {
+    "in": 20,
+    "station": "Bogus Basin",
+    "src": "USDA SNOTEL",
+    "id": "978:ID:SNTL",
+    "elevFt": 6370,
+    "date": "2026-12-13"
+   }
   },
   "White Pass": {
    "status": "Temporarily closed",
    "base": null,
    "lifts": "0/8",
    "runs": "0/47",
-   "note": "20\" in the last 3 days"
+   "note": "20\" in the last 3 days",
+   "measured": {
+    "in": 12,
+    "station": "White Pass E.S. (near base)",
+    "src": "NOAA NOHRSC",
+    "id": "WHPW1",
+    "elevFt": 4469,
+    "date": "2026-12-14"
+   }
   },
   "Mt. Hood Skibowl": {
    "status": "Opens Dec 18 (projected)",
    "base": null,
    "lifts": null,
    "runs": null,
-   "note": null
+   "note": null,
+   "measured": {
+    "in": 12,
+    "station": "Skibowl Summit",
+    "src": "NOAA NOHRSC",
+    "id": "GVT50_MADIS",
+    "elevFt": 4990,
+    "date": "2026-12-14"
+   }
   },
   "Manning Park Resort": {
    "status": "Opens Dec 19 (projected)",
    "base": null,
    "lifts": null,
    "runs": null,
-   "note": null
+   "note": null,
+   "measured": null
   },
   "Cooper Spur": {
    "status": "Opens Dec 26 (projected)",
    "base": null,
    "lifts": null,
    "runs": null,
-   "note": null
+   "note": null,
+   "measured": {
+    "in": 15,
+    "station": "Red Hill (nearby)",
+    "src": "NOAA NOHRSC",
+    "id": "REDO3",
+    "elevFt": 4416,
+    "date": "2026-12-14"
+   }
   },
   "Apex Mountain": {
    "status": "Opens Dec 17 (projected)",
    "base": null,
    "lifts": null,
    "runs": null,
-   "note": null
+   "note": null,
+   "measured": null
   },
   "Silver Mountain": {
    "status": "Temporarily closed",
    "base": 25,
    "lifts": "0/7",
    "runs": "0/81",
-   "note": null
+   "note": null,
+   "measured": {
+    "in": 18,
+    "station": "Sunset",
+    "src": "USDA SNOTEL",
+    "id": "803:ID:SNTL",
+    "elevFt": 5570,
+    "date": "2026-12-13"
+   }
   },
   "Hoodoo": {
    "status": "Opens Dec 18 (projected)",
    "base": null,
    "lifts": null,
    "runs": null,
-   "note": null
+   "note": null,
+   "measured": {
+    "in": 14,
+    "station": "Hoodoo Butte",
+    "src": "NOAA NOHRSC",
+    "id": "HDBTB_MADIS",
+    "elevFt": 5052,
+    "date": "2026-12-14"
+   }
   },
   "Sasquatch Mountain": {
    "status": "Opens Dec 18 (projected)",
    "base": null,
    "lifts": null,
    "runs": null,
-   "note": null
+   "note": null,
+   "measured": null
   },
   "Bluewood": {
    "status": "Opens Dec 18 (projected)",
    "base": null,
    "lifts": null,
    "runs": null,
-   "note": null
+   "note": null,
+   "measured": {
+    "in": 20,
+    "station": "Touchet",
+    "src": "USDA SNOTEL",
+    "id": "824:WA:SNTL",
+    "elevFt": 5520,
+    "date": "2026-12-13"
+   }
   },
   "Mission Ridge": {
    "status": "Temporarily closed",
    "base": 12,
    "lifts": "0/7",
    "runs": "0/55",
-   "note": "Base 12–20\"; reportedly dropped Indy for 26/27"
+   "note": "Base 12–20\"; reportedly dropped Indy for 26/27",
+   "measured": {
+    "in": 17,
+    "station": "Mission Ridge Mid-Mountain",
+    "src": "NOAA NOHRSC",
+    "id": "MSR52_MADIS",
+    "elevFt": 5213,
+    "date": "2026-12-14"
+   }
   },
   "49 Degrees North": {
    "status": "Temporarily closed",
    "base": 8,
    "lifts": "0/7",
    "runs": "0/90",
-   "note": "Base 8–18\""
+   "note": "Base 8–18\"",
+   "measured": null
   },
   "Montana Snowbowl": {
    "status": "Temporarily closed",
    "base": 6,
    "lifts": "2/5",
    "runs": "12/37",
-   "note": "Base 6–28\"; report lists 2 lifts running despite closed status. About 8.5 hr drive"
+   "note": "Base 6–28\"; report lists 2 lifts running despite closed status. About 8.5 hr drive",
+   "measured": {
+    "in": 32,
+    "station": "Stuart Mountain (high, near summit)",
+    "src": "USDA SNOTEL",
+    "id": "901:MT:SNTL",
+    "elevFt": 7270,
+    "date": "2026-12-13"
+   }
   },
   "Mt. Shasta Ski Park": {
    "status": "Opens Dec 18 (projected)",
    "base": null,
    "lifts": null,
    "runs": null,
-   "note": null
+   "note": null,
+   "measured": null
   },
   "Hurricane Ridge": {
    "status": "No report",
    "base": null,
    "lifts": null,
    "runs": null,
-   "note": null
+   "note": null,
+   "measured": {
+    "in": 15,
+    "station": "Hurricane Ridge",
+    "src": "NOAA NOHRSC",
+    "id": "HUR53_MADIS",
+    "elevFt": 5253,
+    "date": "2026-12-14"
+   }
   },
   "Leavenworth Ski Hill": {
    "status": "No report",
    "base": null,
    "lifts": null,
    "runs": null,
-   "note": "Low elevation (~1,350 ft); forecast is mostly rain"
+   "note": "Low elevation (~1,350 ft); forecast is mostly rain",
+   "measured": {
+    "in": 0,
+    "station": "Leavenworth",
+    "src": "NOAA NOHRSC",
+    "id": "LVN11_MADIS",
+    "elevFt": 1178,
+    "date": "2026-12-14"
+   }
   },
   "Loup Loup Ski Bowl": {
    "status": "No report",
    "base": null,
    "lifts": null,
    "runs": null,
-   "note": null
+   "note": null,
+   "measured": {
+    "in": 8,
+    "station": "Muckamuck (about 20 mi north)",
+    "src": "NOAA NOHRSC",
+    "id": "MUKW1",
+    "elevFt": 4462,
+    "date": "2026-12-14"
+   }
   },
   "Little Ski Hill": {
    "status": "No report",
    "base": null,
    "lifts": null,
    "runs": null,
-   "note": null
+   "note": null,
+   "measured": {
+    "in": 12,
+    "station": "Bear Basin",
+    "src": "USDA SNOTEL",
+    "id": "319:ID:SNTL",
+    "elevFt": 5350,
+    "date": "2026-12-13"
+   }
   },
   "Murray Ski Ridge": {
    "status": "No report",
    "base": null,
    "lifts": null,
    "runs": null,
-   "note": "New Indy partner for 26/27; location approximate"
+   "note": "New Indy partner for 26/27; location approximate",
+   "measured": null
   },
   "Phoenix Mountain": {
    "status": "No report",
    "base": null,
    "lifts": null,
    "runs": null,
-   "note": "Location approximate"
+   "note": "Location approximate",
+   "measured": null
   }
- }
+ },
+ "measuredNote": "Measured depth comes from the named station, which may be at a different elevation than the base lodge."
 }
