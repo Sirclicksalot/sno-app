@@ -4,7 +4,7 @@ Mobile web app ranking Indy Pass, Powder Alliance, Ikon and Epic resorts in the 
 
 - Forecasts load live from Open-Meteo (free, no key) each time the page opens; a saved snapshot shows if offline.
 - Resort status, base depth, lifts and runs live in `conditions.json` (status, lifts, runs and reported base from OnTheSnow / resort reports; measured depth from NOAA NOHRSC and USDA SNOTEL stations listed per resort under `measured`). A scheduled Claude task refreshes that file at 5:00 AM and 5:00 PM Pacific; `asOf` is the report date.
-- Drive miles are estimates (straight-line × 1.35) from the selected city.
+- Drive distance and time are fastest road routes from each city (OSRM / OpenStreetMap), without traffic or winter conditions.
 
 ## Publish on GitHub Pages
 1. Create a new repository (e.g. `ski-ranking`) and upload every file in this folder, including `.nojekyll`.
