@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-15T05:20",
+ "asOf": "2026-12-15T15:45",
  "source": "OnTheSnow resort reports",
  "resorts": {
   "Timberline Lodge": {
@@ -9,12 +9,12 @@
    "runs": "4/43",
    "note": null,
    "measured": {
-    "in": 28,
+    "in": 32,
     "station": "Timberline Lodge",
     "src": "NOAA NOHRSC",
     "id": "TIM59_MADIS",
     "elevFt": 5889,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Northwest"
    }
   },
@@ -25,12 +25,12 @@
    "runs": "10/87",
    "note": null,
    "measured": {
-    "in": 23,
+    "in": 24,
     "station": "Mt. Hood Meadows Base",
     "src": "NOAA NOHRSC",
     "id": "MHM54_MADIS",
     "elevFt": 5390,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Northwest"
    }
   },
@@ -93,7 +93,7 @@
     "src": "USDA SNOTEL",
     "id": "978:ID:SNTL",
     "elevFt": 6370,
-    "date": "2026-12-13"
+    "date": "2026-12-14"
    }
   },
   "White Pass": {
@@ -108,7 +108,7 @@
     "src": "NOAA NOHRSC",
     "id": "WHPW1",
     "elevFt": 4469,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Northwest"
    }
   },
@@ -119,12 +119,12 @@
    "runs": null,
    "note": null,
    "measured": {
-    "in": 12,
+    "in": 10,
     "station": "Skibowl Summit",
     "src": "NOAA NOHRSC",
     "id": "GVT50_MADIS",
     "elevFt": 4990,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Northwest"
    }
   },
@@ -143,12 +143,12 @@
    "runs": null,
    "note": null,
    "measured": {
-    "in": 15,
+    "in": 16,
     "station": "Red Hill (nearby)",
     "src": "NOAA NOHRSC",
     "id": "REDO3",
     "elevFt": 4416,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Northwest"
    }
   },
@@ -187,7 +187,7 @@
     "src": "NOAA NOHRSC",
     "id": "HDBTB_MADIS",
     "elevFt": 5052,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Northwest"
    }
   },
@@ -221,12 +221,12 @@
    "runs": "0/55",
    "note": "Base 12–20\"; reportedly dropped Indy for 26/27",
    "measured": {
-    "in": 17,
+    "in": 20,
     "station": "Mission Ridge Mid-Mountain",
     "src": "NOAA NOHRSC",
     "id": "MSR52_MADIS",
     "elevFt": 5213,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Northwest"
    }
   },
@@ -265,7 +265,7 @@
     "src": "NOAA NOHRSC",
     "id": "SDFC1",
     "elevFt": 6827,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Western_Coastal"
    }
   },
@@ -276,12 +276,12 @@
    "runs": null,
    "note": null,
    "measured": {
-    "in": 15,
+    "in": 20,
     "station": "Hurricane Ridge",
     "src": "NOAA NOHRSC",
     "id": "HUR53_MADIS",
     "elevFt": 5253,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Northwest"
    }
   },
@@ -297,7 +297,7 @@
     "src": "NOAA NOHRSC",
     "id": "LVN11_MADIS",
     "elevFt": 1178,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Northwest"
    }
   },
@@ -347,12 +347,12 @@
    "runs": "40/85",
    "note": "Base 17–43\"",
    "measured": {
-    "in": 17,
+    "in": 21,
     "station": "Crystal Base",
     "src": "NOAA NOHRSC",
     "id": "CMT46_MADIS",
     "elevFt": 4646,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Northwest"
    }
   },
@@ -371,12 +371,12 @@
    "runs": null,
    "note": null,
    "measured": {
-    "in": 29,
+    "in": 24,
     "station": "Alpental Mid-Mountain",
     "src": "NOAA NOHRSC",
     "id": "ALP44_MADIS",
     "elevFt": 4360,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Northwest"
    }
   },
@@ -408,7 +408,7 @@
     "src": "NOAA NOHRSC",
     "id": "STS40_MADIS",
     "elevFt": 3980,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Northwest"
    }
   },
@@ -513,12 +513,12 @@
    "runs": null,
    "note": null,
    "measured": {
-    "in": 19,
+    "in": 20,
     "station": "Magic Mountain",
     "src": "NOAA NOHRSC",
     "id": "MGMI1",
     "elevFt": 6985,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Intermountains"
    }
   },
@@ -534,7 +534,7 @@
     "src": "NOAA NOHRSC",
     "id": "PEBI1",
     "elevFt": 6558,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Great_Basin"
    }
   },
@@ -550,7 +550,7 @@
     "src": "NOAA NOHRSC",
     "id": "HWCI1",
     "elevFt": 8005,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Intermountains"
    }
   },
@@ -581,7 +581,7 @@
     "src": "NOAA NOHRSC",
     "id": "SDMM8",
     "elevFt": 7897,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Northern_Rockies"
    }
   },
@@ -600,12 +600,12 @@
    "runs": null,
    "note": null,
    "measured": {
-    "in": 14,
+    "in": 11,
     "station": "Deadman Creek (nearby)",
     "src": "NOAA NOHRSC",
     "id": "DDMM8",
     "elevFt": 6476,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Northern_Rockies"
    }
   },
@@ -616,12 +616,12 @@
    "runs": "0/27",
    "note": null,
    "measured": {
-    "in": 15,
+    "in": 16,
     "station": "Blacktail",
     "src": "NOAA NOHRSC",
     "id": "BLTM8",
     "elevFt": 5541,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Northern_Rockies"
    }
   },
@@ -632,12 +632,12 @@
    "runs": "201/320",
    "note": null,
    "measured": {
-    "in": 28,
+    "in": 26,
     "station": "Lone Mountain",
     "src": "NOAA NOHRSC",
     "id": "BSKM8",
     "elevFt": 8839,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Northern_Rockies"
    }
   },
@@ -648,12 +648,12 @@
    "runs": "0/103",
    "note": null,
    "measured": {
-    "in": 33,
+    "in": 32,
     "station": "Stanislaus Meadow (nearby)",
     "src": "NOAA NOHRSC",
     "id": "SLMC1",
     "elevFt": 7740,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Sierra_Nevada"
    }
   },
@@ -669,7 +669,7 @@
     "src": "NOAA NOHRSC",
     "id": "HNTC1",
     "elevFt": 7064,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Sierras"
    }
   },
@@ -680,12 +680,12 @@
    "runs": "65/71",
    "note": null,
    "measured": {
-    "in": 39,
+    "in": 38,
     "station": "Gianelli Meadow (nearby)",
     "src": "NOAA NOHRSC",
     "id": "GNLC1",
     "elevFt": 8425,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Sierra_Nevada"
    }
   },
@@ -696,12 +696,12 @@
    "runs": "0/52",
    "note": null,
    "measured": {
-    "in": 23,
+    "in": 22,
     "station": "CSS Lab (Donner Pass)",
     "src": "NOAA NOHRSC",
     "id": "CSSC1",
     "elevFt": 6900,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Sierra_Nevada"
    }
   },
@@ -720,12 +720,12 @@
    "runs": "26/49",
    "note": null,
    "measured": {
-    "in": 22,
+    "in": 21,
     "station": "Echo Peak",
     "src": "NOAA NOHRSC",
     "id": "ECOC1",
     "elevFt": 7651,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Sierra_Nevada"
    }
   },
@@ -741,7 +741,7 @@
     "src": "NOAA NOHRSC",
     "id": "SQWC1",
     "elevFt": 7963,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Sierra_Nevada"
    }
   },
@@ -768,12 +768,12 @@
    "runs": "10/26",
    "note": null,
    "measured": {
-    "in": 2,
+    "in": 3,
     "station": "Yellow Post",
     "src": "NOAA NOHRSC",
     "id": "C3YLP_MADIS",
     "elevFt": 7759,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Southwest"
    }
   },
@@ -784,12 +784,12 @@
    "runs": "8/33",
    "note": null,
    "measured": {
-    "in": 2,
+    "in": 3,
     "station": "Yellow Post",
     "src": "NOAA NOHRSC",
     "id": "C3YLP_MADIS",
     "elevFt": 7759,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Southwest"
    }
   },
@@ -813,7 +813,7 @@
     "src": "NOAA NOHRSC",
     "id": "HVNC1",
     "elevFt": 8573,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Sierras"
    }
   },
@@ -824,12 +824,12 @@
    "runs": "68/100",
    "note": null,
    "measured": {
-    "in": 11,
+    "in": 10,
     "station": "Truckee #2 (nearby)",
     "src": "NOAA NOHRSC",
     "id": "TRUC1",
     "elevFt": 6516,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Sierra_Nevada"
    }
   },
@@ -840,12 +840,12 @@
    "runs": "83/84",
    "note": null,
    "measured": {
-    "in": 26,
+    "in": 25,
     "station": "Carson Pass (nearby)",
     "src": "NOAA NOHRSC",
     "id": "CXSC1",
     "elevFt": 8524,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Sierra_Nevada"
    }
   },
@@ -884,7 +884,7 @@
     "src": "NOAA NOHRSC",
     "id": "MVYU1",
     "elevFt": 8747,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Southwest"
    }
   },
@@ -910,12 +910,12 @@
    "runs": "96/149",
    "note": null,
    "measured": {
-    "in": 36,
+    "in": 38,
     "station": "Snowbird",
     "src": "USDA SNOTEL",
     "id": "766:UT:SNTL",
     "elevFt": 9170,
-    "date": "2026-12-13"
+    "date": "2026-12-14"
    }
   },
   "Brighton": {
@@ -998,7 +998,7 @@
     "src": "NOAA NOHRSC",
     "id": "APSC2",
     "elevFt": 10039,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Central_Rockies"
    }
   },
@@ -1014,7 +1014,7 @@
     "src": "NOAA NOHRSC",
     "id": "ECLC2",
     "elevFt": 10669,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Central_Rockies"
    }
   },
@@ -1025,12 +1025,12 @@
    "runs": "4/45",
    "note": null,
    "measured": {
-    "in": 6,
+    "in": 7,
     "station": "Tabernash 2.7 NW (observer)",
     "src": "NOAA NOHRSC",
     "id": "CO-GR-68",
     "elevFt": 8806,
-    "date": "2026-12-13",
+    "date": "2026-12-15",
     "region": "Central_Rockies"
    }
   },
@@ -1041,12 +1041,12 @@
    "runs": null,
    "note": null,
    "measured": {
-    "in": 4,
+    "in": 8,
     "station": "Colorado Mountain College Steamboat",
     "src": "NOAA NOHRSC",
     "id": "C3CMC_MADIS",
     "elevFt": 7129,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Central_Rockies"
    }
   },
@@ -1057,12 +1057,12 @@
    "runs": null,
    "note": null,
    "measured": {
-    "in": 21,
+    "in": 20,
     "station": "Mineral Creek (nearby)",
     "src": "NOAA NOHRSC",
     "id": "MINC2",
     "elevFt": 10052,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Central_Rockies"
    }
   },
@@ -1073,12 +1073,12 @@
    "runs": "11/94",
    "note": null,
    "measured": {
-    "in": 15,
+    "in": 17,
     "station": "Loveland Basin",
     "src": "NOAA NOHRSC",
     "id": "LBAC2",
     "elevFt": 11473,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Central_Rockies"
    }
   },
@@ -1117,7 +1117,7 @@
     "src": "NOAA NOHRSC",
     "id": "FMTC2",
     "elevFt": 11273,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Central_Rockies"
    }
   },
@@ -1128,12 +1128,12 @@
    "runs": "8/147",
    "note": null,
    "measured": {
-    "in": 15,
+    "in": 21,
     "station": "Grizzly Peak",
     "src": "NOAA NOHRSC",
     "id": "GZPC2",
     "elevFt": 11168,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Central_Rockies"
    }
   },
@@ -1144,12 +1144,12 @@
    "runs": "198/366",
    "note": null,
    "measured": {
-    "in": 30,
+    "in": 29,
     "station": "Snowmass Ski Area Timberline (upper)",
     "src": "NOAA NOHRSC",
     "id": "CATLS_MADIS",
     "elevFt": 11499,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Central_Rockies"
    }
   },
@@ -1165,7 +1165,7 @@
     "src": "NOAA NOHRSC",
     "id": "CPMC2",
     "elevFt": 10528,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Central_Rockies"
    }
   },
@@ -1176,12 +1176,12 @@
    "runs": "14/63",
    "note": null,
    "measured": {
-    "in": 8,
+    "in": 9,
     "station": "Lake Eldora",
     "src": "NOAA NOHRSC",
     "id": "LELC2",
     "elevFt": 9728,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Central_Rockies"
    }
   },
@@ -1192,12 +1192,12 @@
    "runs": "35/184",
    "note": null,
    "measured": {
-    "in": 22,
+    "in": 23,
     "station": "Dry Lake (nearby)",
     "src": "NOAA NOHRSC",
     "id": "DRLC2",
     "elevFt": 8297,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Central_Rockies"
    }
   },
@@ -1208,12 +1208,12 @@
    "runs": "30/171",
    "note": null,
    "measured": {
-    "in": 13,
+    "in": 18,
     "station": "Winter Park",
     "src": "NOAA NOHRSC",
     "id": "WTPC2",
     "elevFt": 10187,
-    "date": "2026-12-13",
+    "date": "2026-12-15",
     "region": "Central_Rockies"
    }
   },
@@ -1224,12 +1224,12 @@
    "runs": "96/277",
    "note": null,
    "measured": {
-    "in": 22,
+    "in": 24,
     "station": "Vail Ski Area Mid-Mountain",
     "src": "NOAA NOHRSC",
     "id": "CAVMM_MADIS",
     "elevFt": 10328,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Central_Rockies"
    }
   },
@@ -1240,12 +1240,12 @@
    "runs": "34/173",
    "note": null,
    "measured": {
-    "in": 13,
+    "in": 12,
     "station": "Beaver Creek Village",
     "src": "NOAA NOHRSC",
     "id": "BCVC2",
     "elevFt": 8543,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Central_Rockies"
    }
   },
@@ -1271,12 +1271,12 @@
    "runs": "32/140",
    "note": null,
    "measured": {
-    "in": 15,
+    "in": 21,
     "station": "Grizzly Peak (nearby)",
     "src": "NOAA NOHRSC",
     "id": "GZPC2",
     "elevFt": 11168,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Central_Rockies"
    }
   },
@@ -1292,7 +1292,7 @@
     "src": "NOAA NOHRSC",
     "id": "BUTC2",
     "elevFt": 10230,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Central_Rockies"
    }
   },
@@ -1308,7 +1308,7 @@
     "src": "NOAA NOHRSC",
     "id": "CAPBA_MADIS",
     "elevFt": 10925,
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "region": "Central_Rockies"
    }
   },
