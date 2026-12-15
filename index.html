@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1240c4">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Ski resort snow ranking</title>
+<meta name="claude:search" content="A mobile-first ranking of Indy Pass and Powder Alliance ski resorts within a day's drive of Portland, Oregon, shown as tiles. Each tile shows forecast snow for the next 24, 48, 72 and 120 hours, rain, temperatures, base depth, lifts and runs open, and estimated drive distance. Resorts are ranked open first, then by near-term snowfall, with rain-only forecasts pushed down. Similar to a snow report or powder forecast list.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0e14);--card:light-dark(#ffffff,#151a23);--ink:light-dark(#0e1116,#eef1f6);--mute:light-dark(#5a6170,#9aa3b2);--line:light-dark(#dfe3ea,#2a3140);--blue:light-dark(#1240c4,#6d95ff);--band:light-dark(#1240c4,#0f2a7a);--soft:light-dark(#e8eeff,#1b2540);--rain:light-dark(#d63c22,#ff7a5c);--ok:light-dark(#0b7a43,#4fd48f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.num{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;line-height:1.05}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--band);color:#fff;padding:22px 16px 18px}
+header .w,main{max-width:760px;margin:0 auto}
+header h1{font-size:clamp(32px,8vw,46px);margin:0 0 6px}
+header p{margin:0;opacity:.88;font-size:15px}
+#lead{font-size:17px;opacity:1;margin-bottom:8px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.lbl{font-size:13px;opacity:.8;margin-top:14px}
+.seg button{padding:0 14px}
+.chips button{font:600 15px Barlow,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid rgba(255,255,255,.55);background:transparent;color:#fff;cursor:pointer}
+.chips button[aria-pressed=true]{background:#fff;color:#1240c4;border-color:#fff}
+.chips button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+</style>
+<header><div class="w">
+<h1>Where to ski next</h1>
+<p id="lead"></p>
+<p id="meta"></p>
+<p id="live">Loading live forecast…</p>
+<div class="lbl">Sort by</div>
+<div class="chips seg" role="group" aria-label="Sort resorts" id="sort">
+<button data-s="0" aria-pressed="true">24 hr</button>
+<button data-s="1" aria-pressed="false">48 hr</button>
+<button data-s="2" aria-pressed="false">72 hr</button>
+<button data-s="3" aria-pressed="false">96 hr</button>
+<button data-s="4" aria-pressed="false">120 hr</button>
+<button data-s="d" aria-pressed="false">Distance</button>
+</div>
+<div class="lbl">Show</div>
+<div class="chips" role="group" aria-label="Filter resorts" id="filt">
+<button data-f="all" aria-pressed="true">All</button>
+<button data-f="open" aria-pressed="false">Open now</button>
+<button data-f="Indy" aria-pressed="false">Indy Pass</button>
+<button data-f="Powder" aria-pressed="false">Powder Alliance</button>
+</div>
+</div></header>
+<style>
+main{padding:16px 12px 40px}
+.sec{font-size:22px;margin:22px 4px 10px;color:var(--mute)}
+.sec:first-child{margin-top:4px}
+.t{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+.t.closed{background:light-dark(#f2f3f5,#11141a);border-color:transparent}
+.t.closed>*{opacity:.6;filter:grayscale(1)}
+.t.closed .pill{opacity:1}
+.t.wet{border-style:dashed;border-color:var(--rain)}
+.hd{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:start}
+.rk{width:40px;height:40px;border-radius:50%;background:var(--soft);color:var(--blue);display:grid;place-items:center;font:700 20px "Barlow Condensed",sans-serif}
+.nm{font-weight:600;font-size:18px;line-height:1.2}
+.sub{color:var(--mute);font-size:14px}
+.pill{font-size:13px;font-weight:600;padding:3px 10px;border-radius:12px;white-space:nowrap;background:var(--soft);color:var(--mute)}
+.pill.open{background:light-dark(#dff5e8,#10301f);color:var(--ok)}
+.pill.wet{background:light-dark(#fde6e1,#3a1710);color:var(--rain)}
+.snow{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;margin:14px 0 12px}
+.big .num{font-size:52px;color:var(--blue)}
+.big .num small{font-size:26px}
+.big .sub{margin-top:2px}
+.bars{display:grid;gap:5px}
+.bar.on span:first-child{color:var(--ink);font-weight:600}
+.bar{display:grid;grid-template-columns:44px minmax(0,1fr) 46px;gap:8px;align-items:center;font-size:13px;color:var(--mute)}
+.bar i{display:block;height:10px;border-radius:5px;background:var(--soft);overflow:hidden}
+.bar i b{display:block;height:100%;background:var(--blue);border-radius:5px}
+.bar span:last-child{text-align:right;color:var(--ink);font-weight:600}
+.st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 10px;border-top:1px solid var(--line);padding-top:10px}
+.st div{font-size:13px;color:var(--mute)}
+.st strong{display:block;font-size:16px;color:var(--ink);font-weight:600}
+.st .r strong{color:var(--rain)}
+.nt{font-size:14px;color:var(--mute);margin:10px 0 0}
+footer{max-width:760px;margin:0 auto;padding:0 16px 32px;color:var(--mute);font-size:14px}
+</style>
+<main id="list" aria-live="polite"></main>
+<footer><p>Snow and rain are cumulative from the forecast start, at each resort's main lodge elevation, loaded live from Open-Meteo each time the page opens (a saved snapshot is shown if that fails). Base depth, status, lifts and runs come from OnTheSnow resort reports dated <span id="cond"></span> and are not live. Drive miles are estimates. Ranking: open resorts first. Within each group, resorts forecast to get rain but no snow, with temps staying above 32°F over the chosen window, drop to the bottom. Snow sorts rank by snow over the chosen window, then the other windows, base depth, distance and least rain. Distance sorts nearest first. Not-open resorts are greyed out.</p></footer>
+<script>
+{
+const D={"start": "2026-12-14T18:00", "r": [{"n": "Timberline Lodge", "st": "Open", "base": 28, "mi": 62, "lifts": 22, "runs": 9, "liftsTxt": "2/9", "runsTxt": "4/43", "pass_": "Powder Alliance", "state": "OR", "note": null, "snow": [7.2, 8.2, 9.2, 9.7, 9.7], "rain": [0.1, 0.1, 0.1, 0.48, 1.53], "lo": [18, 18, 18, 18, 18], "hi": [32, 37, 37, 37, 37], "lat": 45.331, "lon": -121.711, "el": 1817}, {"n": "Mt. Hood Meadows", "st": "Open", "base": 24, "mi": 68, "lifts": 25, "runs": 11, "liftsTxt": "3/12", "runsTxt": "10/87", "pass_": "Indy", "state": "OR", "note": null, "snow": [7.3, 8.1, 9.3, 9.7, 9.7], "rain": [0.17, 0.17, 0.17, 0.44, 1.27], "lo": [21, 21, 21, 21, 21], "hi": [34, 39, 39, 39, 40], "lat": 45.3317, "lon": -121.665, "el": 1600}, {"n": "Mt. Washington Alpine Resort", "st": "Open", "base": 18, "mi": 400, "lifts": 80, "runs": 10, "liftsTxt": "8/10", "runsTxt": "8/84", "pass_": "Indy", "state": "BC", "note": "Drive includes a BC Ferries crossing", "snow": [0.7, 3.1, 5.6, 8.2, 12.6], "rain": [0.16, 0.24, 0.4, 0.6, 0.83], "lo": [27, 27, 27, 25, 25], "hi": [33, 33, 33, 33, 33], "lat": 49.742, "lon": -125.293, "el": 1100}, {"n": "Brundage Mountain", "st": "Open", "base": 28, "mi": 435, "lifts": 67, "runs": 46, "liftsTxt": "4/6", "runsTxt": "32/69", "pass_": "Indy", "state": "ID", "note": "Base 28–41\"", "snow": [0.2, 0.2, 0.6, 1.1, 5.0], "rain": [0.0, 0.0, 0.0, 0.0, 0.02], "lo": [17, 16, 12, 12, 12], "hi": [30, 30, 30, 30, 32], "lat": 45.004, "lon": -116.155, "el": 1780}, {"n": "Big White", "st": "Open", "base": 35, "mi": 555, "lifts": 31, "runs": 8, "liftsTxt": "5/16", "runsTxt": "9/119", "pass_": "Indy", "state": "BC", "note": "About 8.5 hr drive", "snow": [0.9, 0.9, 1.0, 1.4, 1.7], "rain": [0.0, 0.0, 0.0, 0.0, 0.01], "lo": [15, 9, 6, 6, 6], "hi": [26, 26, 26, 26, 26], "lat": 49.722, "lon": -118.929, "el": 1755}, {"n": "Baldy Mountain", "st": "Open", "base": 23, "mi": 455, "lifts": 50, "runs": 28, "liftsTxt": "2/4", "runsTxt": "11/40", "pass_": "Indy", "state": "BC", "note": null, "snow": [0.8, 0.8, 0.9, 1.6, 2.3], "rain": [0.0, 0.0, 0.0, 0.0, 0.0], "lo": [17, 12, 8, 8, 8], "hi": [26, 28, 28, 28, 28], "lat": 49.165, "lon": -119.237, "el": 1750}, {"n": "Tamarack Resort", "st": "Open", "base": 32, "mi": 450, "lifts": 43, "runs": 36, "liftsTxt": "3/7", "runsTxt": "21/59", "pass_": "Indy", "state": "ID", "note": "Joined Ikon for 26/27; Indy access reported unclear, confirm before going", "snow": [1.4, 1.4, 1.8, 2.3, 3.1], "rain": [0.01, 0.01, 0.01, 0.05, 0.24], "lo": [21, 13, 13, 13, 13], "hi": [33, 33, 33, 33, 37], "lat": 44.671, "lon": -116.123, "el": 1494}, {"n": "Bogus Basin", "st": "Open", "base": 21, "mi": 446, "lifts": 50, "runs": 18, "liftsTxt": "5/10", "runsTxt": "17/92", "pass_": "Powder Alliance", "state": "ID", "note": null, "snow": [0.0, 0.0, 0.0, 0.2, 1.0], "rain": [0.0, 0.0, 0.0, 0.0, 0.04], "lo": [21, 20, 17, 17, 17], "hi": [31, 31, 31, 31, 36], "lat": 43.764, "lon": -116.102, "el": 1768}, {"n": "White Pass", "st": "Temporarily closed", "base": null, "mi": 160, "lifts": 0, "runs": 0, "liftsTxt": "0/8", "runsTxt": "0/47", "pass_": "Indy + Powder Alliance", "state": "WA", "note": "20\" in the last 3 days", "snow": [4.4, 4.7, 6.8, 13.7, 19.9], "rain": [0.02, 0.02, 0.02, 0.02, 1.66], "lo": [23, 23, 23, 23, 23], "hi": [34, 39, 39, 39, 39], "lat": 46.637, "lon": -121.391, "el": 1372}, {"n": "Mt. Hood Skibowl", "st": "Opens Dec 18 (projected)", "base": null, "mi": 54, "lifts": null, "runs": null, "liftsTxt": null, "runsTxt": null, "pass_": "Powder Alliance", "state": "OR", "note": null, "snow": [1.8, 1.8, 1.8, 1.8, 1.8], "rain": [0.18, 0.31, 0.42, 0.87, 1.92], "lo": [27, 25, 25, 25, 25], "hi": [37, 44, 44, 44, 45], "lat": 45.302, "lon": -121.772, "el": 1067}, {"n": "Manning Park Resort", "st": "Opens Dec 19 (projected)", "base": null, "mi": 405, "lifts": null, "runs": null, "liftsTxt": null, "runsTxt": null, "pass_": "Indy", "state": "BC", "note": null, "snow": [2.1, 2.1, 2.5, 5.1, 11.1], "rain": [0.18, 0.18, 0.19, 0.19, 0.19], "lo": [20, 13, 11, 11, 11], "hi": [32, 39, 39, 39, 39], "lat": 49.08, "lon": -120.85, "el": 1400}, {"n": "Cooper Spur", "st": "Opens Dec 26 (projected)", "base": null, "mi": 88, "lifts": null, "runs": null, "liftsTxt": null, "runsTxt": null, "pass_": "Indy", "state": "OR", "note": null, "snow": [4.1, 4.1, 4.8, 4.8, 4.8], "rain": [0.34, 0.5, 0.58, 1.0, 2.18], "lo": [26, 25, 25, 25, 25], "hi": [38, 38, 38, 38, 44], "lat": 45.4198, "lon": -121.5962, "el": 1219}, {"n": "Apex Mountain", "st": "Opens Dec 17 (projected)", "base": null, "mi": 470, "lifts": null, "runs": null, "liftsTxt": null, "runsTxt": null, "pass_": "Indy", "state": "BC", "note": null, "snow": [1.7, 1.7, 1.8, 1.9, 1.9], "rain": [0.0, 0.0, 0.0, 0.0, 0.0], "lo": [20, 18, 9, 9, 9], "hi": [30, 34, 34, 34, 34], "lat": 49.391, "lon": -119.905, "el": 1575}, {"n": "Silver Mountain", "st": "Temporarily closed", "base": 25, "mi": 415, "lifts": 0, "runs": 0, "liftsTxt": "0/7", "runsTxt": "0/81", "pass_": "Indy + Powder Alliance", "state": "ID", "note": null, "snow": [2.5, 2.5, 4.3, 8.5, 12.2], "rain": [0.0, 0.0, 0.0, 0.0, 1.08], "lo": [20, 14, 11, 11, 11], "hi": [30, 30, 30, 30, 31], "lat": 47.5, "lon": -116.1, "el": 1737}, {"n": "Hoodoo", "st": "Opens Dec 18 (projected)", "base": null, "mi": 135, "lifts": null, "runs": null, "liftsTxt": null, "runsTxt": null, "pass_": "Indy", "state": "OR", "note": null, "snow": [2.6, 3.7, 3.7, 4.2, 4.2], "rain": [0.33, 0.33, 0.34, 0.51, 1.06], "lo": [23, 21, 19, 19, 19], "hi": [35, 41, 41, 41, 41], "lat": 44.408, "lon": -121.871, "el": 1423}, {"n": "Sasquatch Mountain", "st": "Opens Dec 18 (projected)", "base": null, "mi": 345, "lifts": null, "runs": null, "liftsTxt": null, "runsTxt": null, "pass_": "Indy", "state": "BC", "note": null, "snow": [2.1, 2.3, 5.9, 11.4, 20.8], "rain": [0.18, 0.21, 0.37, 0.98, 1.83], "lo": [28, 27, 27, 27, 26], "hi": [38, 38, 38, 38, 38], "lat": 49.378, "lon": -121.927, "el": 1000}, {"n": "Bluewood", "st": "Opens Dec 18 (projected)", "base": null, "mi": 290, "lifts": null, "runs": null, "liftsTxt": null, "runsTxt": null, "pass_": "Indy", "state": "WA", "note": null, "snow": [2.0, 2.0, 3.0, 3.6, 3.6], "rain": [0.13, 0.13, 0.13, 0.24, 0.54], "lo": [22, 18, 18, 18, 18], "hi": [36, 36, 36, 36, 43], "lat": 46.082, "lon": -117.851, "el": 1385}, {"n": "Mission Ridge", "st": "Temporarily closed", "base": 12, "mi": 280, "lifts": 0, "runs": 0, "liftsTxt": "0/7", "runsTxt": "0/55", "pass_": "Powder Alliance", "state": "WA", "note": "Base 12–20\"; reportedly dropped Indy for 26/27", "snow": [1.3, 1.3, 1.3, 1.8, 2.6], "rain": [0.04, 0.04, 0.04, 0.12, 0.7], "lo": [23, 23, 23, 23, 23], "hi": [33, 34, 34, 34, 35], "lat": 47.292, "lon": -120.4, "el": 1393}, {"n": "49 Degrees North", "st": "Temporarily closed", "base": 8, "mi": 395, "lifts": 0, "runs": 0, "liftsTxt": "0/7", "runsTxt": "0/90", "pass_": "Indy", "state": "WA", "note": "Base 8–18\"", "snow": [1.8, 1.8, 2.0, 2.5, 2.5], "rain": [0.09, 0.09, 0.1, 0.11, 0.11], "lo": [26, 23, 23, 23, 23], "hi": [33, 33, 33, 33, 33], "lat": 48.3, "lon": -117.564, "el": 1196}, {"n": "Montana Snowbowl", "st": "Temporarily closed", "base": 6, "mi": 555, "lifts": 40, "runs": 32, "liftsTxt": "2/5", "runsTxt": "12/37", "pass_": "Indy", "state": "MT", "note": "Base 6–28\"; report lists 2 lifts running despite closed status. About 8.5 hr drive", "snow": [0.1, 0.1, 0.2, 0.3, 1.0], "rain": [0.0, 0.0, 0.01, 0.01, 0.18], "lo": [24, 16, 12, 12, 12], "hi": [33, 33, 33, 33, 38], "lat": 47.014, "lon": -113.999, "el": 1524}, {"n": "Mt. Shasta Ski Park", "st": "Opens Dec 18 (projected)", "base": null, "mi": 355, "lifts": null, "runs": null, "liftsTxt": null, "runsTxt": null, "pass_": "Indy + Powder Alliance", "state": "CA", "note": null, "snow": [0.0, 0.0, 0.0, 0.0, 0.0], "rain": [0.0, 0.0, 0.0, 0.0, 0.0], "lo": [30, 30, 29, 29, 29], "hi": [41, 42, 46, 54, 54], "lat": 41.32, "lon": -122.198, "el": 1676}, {"n": "Hurricane Ridge", "st": "No report", "base": null, "mi": 255, "lifts": null, "runs": null, "liftsTxt": null, "runsTxt": null, "pass_": "Indy", "state": "WA", "note": null, "snow": [4.1, 5.1, 5.2, 7.5, 12.8], "rain": [0.06, 0.13, 0.14, 0.86, 1.49], "lo": [19, 19, 19, 19, 19], "hi": [32, 32, 32, 32, 32], "lat": 47.97, "lon": -123.497, "el": 1597}, {"n": "Leavenworth Ski Hill", "st": "No report", "base": null, "mi": 295, "lifts": null, "runs": null, "liftsTxt": null, "runsTxt": null, "pass_": "Indy", "state": "WA", "note": "Low elevation (~1,350 ft); forecast is mostly rain", "snow": [0.4, 0.4, 0.4, 0.4, 0.4], "rain": [0.12, 0.12, 0.15, 0.75, 2.98], "lo": [30, 30, 30, 30, 30], "hi": [43, 43, 45, 45, 45], "lat": 47.607, "lon": -120.672, "el": 410}, {"n": "Loup Loup Ski Bowl", "st": "No report", "base": null, "mi": 370, "lifts": null, "runs": null, "liftsTxt": null, "runsTxt": null, "pass_": "Indy", "state": "WA", "note": null, "snow": [0.5, 0.5, 0.5, 0.6, 1.8], "rain": [0.0, 0.0, 0.0, 0.01, 0.04], "lo": [24, 21, 18, 18, 18], "hi": [30, 30, 30, 32, 33], "lat": 48.393, "lon": -119.904, "el": 1231}, {"n": "Little Ski Hill", "st": "No report", "base": null, "mi": 425, "lifts": null, "runs": null, "liftsTxt": null, "runsTxt": null, "pass_": "Indy", "state": "ID", "note": null, "snow": [0.2, 0.2, 0.6, 0.9, 3.5], "rain": [0.0, 0.0, 0.0, 0.0, 0.01], "lo": [20, 15, 15, 15, 15], "hi": [31, 31, 31, 32, 35], "lat": 44.92, "lon": -116.17, "el": 1525}, {"n": "Murray Ski Ridge", "st": "No report", "base": null, "mi": 460, "lifts": null, "runs": null, "liftsTxt": null, "runsTxt": null, "pass_": "Indy", "state": "BC", "note": "New Indy partner for 26/27; location approximate", "snow": [0.1, 0.1, 0.1, 0.1, 0.2], "rain": [0.04, 0.04, 0.04, 0.05, 0.05], "lo": [30, 26, 20, 20, 20], "hi": [38, 39, 39, 39, 39], "lat": 49.6, "lon": -119.71, "el": null}, {"n": "Phoenix Mountain", "st": "No report", "base": null, "mi": 470, "lifts": null, "runs": null, "liftsTxt": null, "runsTxt": null, "pass_": "Indy", "state": "BC", "note": "Location approximate", "snow": [0.1, 0.1, 0.2, 1.1, 1.8], "rain": [0.0, 0.0, 0.0, 0.0, 0.0], "lo": [23, 17, 13, 13, 13], "hi": [31, 31, 31, 31, 31], "lat": 49.1, "lon": -118.6, "el": null}], "cond": "Dec 14, 2026"};
+let R;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const HZ=['24 hr','48 hr','72 hr','96 hr','120 hr'];
+R=D.r.map(r=>({...r,open:r.st==='Open'}));
+let max=1;
+document.getElementById('cond').textContent=D.cond;
+const setMeta=()=>{max=Math.max(...R.map(r=>r.snow[4]),1);document.getElementById('meta').textContent='Forecast from '+new Date(D.start).toLocaleString('en-US',{weekday:'short',month:'short',day:'numeric',hour:'numeric'})+' · '+R.length+' resorts within about 8 hours'};
+setMeta();
+const K=[24,48,72,96,120];
+const live=async()=>{
+ const el=document.getElementById('live');
+ try{
+  const q=k=>R.map(r=>r[k]??'nan').join(',');
+  const u='https://api.open-meteo.com/v1/forecast?latitude='+q('lat')+'&longitude='+q('lon')+'&elevation='+q('el')+'&hourly=snowfall,rain,temperature_2m&forecast_hours=120&precipitation_unit=inch&temperature_unit=fahrenheit&timezone=America%2FLos_Angeles';
+  const res=await fetch(u);if(!res.ok)throw 0;
+  const j=await res.json();
+  j.forEach((x,i)=>{const h=x.hourly,r=R[i],sum=(a,k)=>a.slice(0,k).reduce((p,v)=>p+(v||0),0);
+   r.snow=K.map(k=>Math.round(sum(h.snowfall,k)*10)/10);r.rain=K.map(k=>Math.round(sum(h.rain,k)*100)/100);
+   r.lo=K.map(k=>Math.round(Math.min(...h.temperature_2m.slice(0,k))));r.hi=K.map(k=>Math.round(Math.max(...h.temperature_2m.slice(0,k))));});
+  D.start=j[0].hourly.time[0];setMeta();
+  el.textContent='Live forecast loaded '+new Date().toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'});
+  draw();
+ }catch(e){el.textContent='Offline: showing saved forecast';}
+};
+let s='0',f='all',h=0;
+try{s=localStorage.getItem('skiSort')||'0';f=localStorage.getItem('skiFilter')||'all'}catch(e){}
+const wet=(r,k)=>r.snow[k]===0&&r.rain[k]>0&&r.lo[k]>32;
+const rank=()=>{
+ h=s==='d'?h:+s;
+ const order=[h,...[0,1,2,3,4].filter(i=>i!==h)];
+ R.forEach(r=>r.wet=wet(r,h));
+ R.sort((a,b)=>(b.open-a.open)||(a.wet-b.wet)||(s==='d'?a.mi-b.mi:0)||order.reduce((x,i)=>x||(b.snow[i]-a.snow[i]),0)||((b.base||0)-(a.base||0))||(a.mi-b.mi)||(a.rain[h]-b.rain[h]));
+ R.forEach((r,i)=>r.rank=i+1);
+};
+const tile=r=>{
+ const bars=r.snow.map((v,i)=>`<div class="bar${i===h?' on':''}"><span>${HZ[i]}</span><i><b style="width:${(v/max*100).toFixed(1)}%"></b></i><span>${v.toFixed(1)}″</span></div>`).join('');
+ const pill=r.wet?'<span class="pill wet">Rain only</span>':`<span class="pill ${r.open?'open':''}">${esc(r.st.replace(' (projected)',''))}</span>`;
+ const x=[['Base',r.base!=null?r.base+'″':'—'],['Drive','~'+r.mi+' mi'],['Temps '+HZ[h],r.lo[h]+'–'+r.hi[h]+'°F'],['Lifts',r.lifts!=null?r.lifts+'%':'—'],['Runs',r.runs!=null?r.runs+'%':'—'],['Rain '+HZ[h],r.rain[h].toFixed(2)+'″',r.rain[h]>=0.5]];
+ return `<article class="t${r.open?'':' closed'}${r.wet?' wet':''}"><div class="hd"><div class="rk">${r.rank}</div><div><div class="nm">${esc(r.n)}</div><div class="sub">${esc(r.state)} · ${esc(r.pass_)}</div></div>${pill}</div>
+ <div class="snow"><div class="big"><div class="num">${r.snow[h].toFixed(1)}<small>″</small></div><div class="sub">snow, next ${HZ[h]}</div></div><div class="bars">${bars}</div></div>
+ <div class="st">${x.map(v=>`<div class="${v[2]?'r':''}">${v[0]}<strong>${esc(v[1])}</strong></div>`).join('')}</div>
+ ${r.note?`<p class="nt">${esc(r.note)}</p>`:''}</article>`};
+const draw=()=>{
+ rank();
+ const top=R.filter(r=>r.open).sort((a,b)=>b.snow[h]-a.snow[h]).slice(0,2);
+ document.getElementById('lead').textContent=top.map(r=>r.n+' '+r.snow[h].toFixed(1)+'″').join(' and ')+' lead the next '+HZ[h]+' among open resorts.';
+ const L=R.filter(r=>f==='all'||(f==='open'?r.open:r.pass_.includes(f)));
+ const o=L.filter(r=>r.open),c=L.filter(r=>!r.open);
+ document.getElementById('list').innerHTML=(o.length?'<h2 class="sec">Open now</h2>'+o.map(tile).join(''):'')+(c.length?'<h2 class="sec">Not open yet</h2>'+c.map(tile).join(''):'');
+ document.querySelectorAll('#filt button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));
+ document.querySelectorAll('#sort button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===s));
+};
+document.querySelectorAll('#filt button').forEach(b=>b.addEventListener('click',()=>{f=b.dataset.f;try{localStorage.setItem('skiFilter',f)}catch(e){}draw()}));
+document.querySelectorAll('#sort button').forEach(b=>b.addEventListener('click',()=>{s=b.dataset.s;try{localStorage.setItem('skiSort',s)}catch(e){}draw()}));
+draw();
+live();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>
