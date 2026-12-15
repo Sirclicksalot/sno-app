@@ -27,12 +27,21 @@ header .w,main{max-width:760px;margin:0 auto}
 header h1{font-size:clamp(32px,8vw,46px);margin:0 0 6px}
 header p{margin:0;opacity:.88;font-size:15px}
 #lead{font-size:17px;opacity:1;margin-bottom:8px}
-.lbl{font-size:13px;opacity:.85;margin-top:14px}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.fl{margin-top:14px;display:grid;gap:6px}
+details{background:rgba(255,255,255,.1);border-radius:12px}
+summary{list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:44px;padding:0 14px;cursor:pointer;font-size:15px}
+summary::-webkit-details-marker{display:none}
+summary span{opacity:.85}
+summary b{font-weight:600;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+summary b::after{content:" ▾";opacity:.7}
+details[open] summary b::after{content:" ▴"}
+summary:focus-visible{outline:3px solid #fff;outline-offset:2px}
+details .chips,details select{margin:0 14px 12px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
 .chips button{font:600 15px Barlow,sans-serif;min-height:44px;padding:0 14px;border-radius:22px;border:1.5px solid rgba(255,255,255,.55);background:transparent;color:#fff;cursor:pointer}
 .chips button[aria-pressed=true]{background:#fff;color:#1240c4;border-color:#fff}
 .chips button:focus-visible,select:focus-visible{outline:3px solid #fff;outline-offset:2px}
-select{font:600 16px Barlow,sans-serif;min-height:44px;margin-top:6px;padding:0 12px;border-radius:10px;border:1.5px solid #fff;background:#fff;color:#1240c4;width:min(100%,280px)}
+select{font:600 16px Barlow,sans-serif;min-height:44px;padding:0 12px;border-radius:10px;border:1.5px solid #fff;background:#fff;color:#1240c4;width:min(100%,280px)}
 </style>
 <header><div class="w">
 <h1>Where to ski next</h1>
@@ -40,27 +49,33 @@ select{font:600 16px Barlow,sans-serif;min-height:44px;margin-top:6px;padding:0 
 <p id="meta"></p>
 <p id="cmeta"></p>
 <p id="live">Loading live forecast…</p>
-<div class="lbl"><label for="loc">Distance from</label></div>
-<select id="loc">
+<div class="fl">
+<details id="d-loc"><summary><span>Distance from</span><b id="v-loc"></b></summary>
+<select id="loc" aria-label="Distance from">
 <option value="sea">Seattle, WA</option>
 <option value="van">Vancouver, WA</option>
-<option value="pdx" selected>Portland, OR</option>
+<option value="pdx">Portland, OR</option>
 <option value="hr">Hood River, OR</option>
 <option value="sal">Salem, OR</option>
 <option value="bend">Bend, OR</option>
 <option value="eug">Eugene, OR</option>
-</select>
-<div class="lbl">Sort by</div>
+</select></details>
+<details id="d-sort"><summary><span>Sort by</span><b id="v-sort"></b></summary>
 <div class="chips" role="group" aria-label="Sort resorts" id="sort">
 <button data-s="0">24 hr</button><button data-s="1">48 hr</button><button data-s="2">72 hr</button><button data-s="3">96 hr</button><button data-s="4">120 hr</button><button data-s="d">Distance</button>
-</div>
-<div class="lbl">Passes (pick any)</div>
+</div></details>
+<details id="d-reg"><summary><span>Regions</span><b id="v-reg"></b></summary>
+<div class="chips" role="group" aria-label="Filter by region" id="reg">
+<button data-r="nw">Northwest</button><button data-r="ca">California</button><button data-r="ut">Utah</button><button data-r="co">Colorado</button><button data-r="rm">Wyoming &amp; Montana</button><button data-r="ak">Alaska</button><button data-r="cn">Canada</button>
+</div></details>
+<details id="d-pass"><summary><span>Passes</span><b id="v-pass"></b></summary>
 <div class="chips" role="group" aria-label="Filter by pass" id="pass">
 <button data-p="Indy">Indy</button><button data-p="Powder Alliance">Powder Alliance</button><button data-p="Ikon">Ikon</button><button data-p="Epic">Epic</button>
-</div>
-<div class="lbl">Status</div>
+</div></details>
+<details id="d-stat"><summary><span>Status</span><b id="v-stat"></b></summary>
 <div class="chips" role="group" aria-label="Filter by status" id="stat">
 <button data-o="open">Open</button><button data-o="closed">Not open</button>
+</div></details>
 </div>
 </div></header>
 <style>
@@ -110,7 +125,9 @@ const R=D.r.map(r=>({...r,st:'No report',open:false,base:null,lifts:null,runs:nu
 const pct=t=>{if(!t)return null;const[a,b]=t.split('/').map(Number);return b?Math.round(a/b*100):null};
 const store=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const load=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}};
-let s=load('sno.sort','0'),loc=load('sno.loc','pdx'),P=load('sno.pass',['Indy','Powder Alliance','Ikon','Epic']),S=load('sno.stat',['open','closed']),h=0;
+let s=load('sno2.sort','0'),loc=load('sno2.loc','pdx'),P=load('sno2.pass',['Powder Alliance']),S=load('sno2.stat',['open']),G=load('sno2.reg',['nw']),h=0;
+const REG={WA:'nw',OR:'nw',ID:'nw',CA:'ca',NV:'ca',UT:'ut',CO:'co',WY:'rm',MT:'rm',AK:'ak',BC:'cn',AB:'cn'};
+const RN={nw:'Northwest',ca:'California',ut:'Utah',co:'Colorado',rm:'Wyoming & Montana',ak:'Alaska',cn:'Canada'};
 if(!O[loc])loc='pdx';
 document.getElementById('loc').value=loc;
 const fmtT=d=>d.toLocaleString('en-US',{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' PST';
@@ -137,21 +154,29 @@ const tile=(r,i,m)=>{
  <div class="st">${x.map(v=>`<div class="${v[2]?'r':''}">${v[0]}<strong>${esc(v[1])}</strong></div>`).join('')}</div>${ms}${r.note?`<p class="nt">${esc(r.note)}</p>`:''}</article>`};
 const draw=()=>{
  rank();
- const top=R.filter(r=>r.open&&r.pass_.some(p=>P.includes(p))).sort((a,b)=>b.snow[h]-a.snow[h]).slice(0,2);
+ const top=R.filter(r=>r.open&&r.pass_.some(p=>P.includes(p))&&G.includes(REG[r.state])).sort((a,b)=>b.snow[h]-a.snow[h]).slice(0,2);
  document.getElementById('lead').textContent=top.length?top.map(r=>r.n+' '+r.snow[h].toFixed(1)+'″').join(' and ')+' lead the next '+HZ[h]+' among open resorts.':'';
- const L=R.filter(r=>r.pass_.some(p=>P.includes(p))&&S.includes(r.open?'open':'closed'));
+ const L=R.filter(r=>r.pass_.some(p=>P.includes(p))&&S.includes(r.open?'open':'closed')&&G.includes(REG[r.state]));
  const m=max();let i=0;
  const o=L.filter(r=>r.open),c=L.filter(r=>!r.open);
- document.getElementById('list').innerHTML=(o.length?'<h2 class="sec">Open now</h2>'+o.map(r=>tile(r,++i,m)).join(''):'')+(c.length?'<h2 class="sec">Not open yet</h2>'+c.map(r=>tile(r,++i,m)).join(''):'')||'<p class="empty">No resorts match. Pick at least one pass and one status.</p>';
+ document.getElementById('list').innerHTML=(o.length?'<h2 class="sec">Open now</h2>'+o.map(r=>tile(r,++i,m)).join(''):'')+(c.length?'<h2 class="sec">Not open yet</h2>'+c.map(r=>tile(r,++i,m)).join(''):'')||'<p class="empty">No resorts match. Try adding a region, pass or status.</p>';
  document.querySelectorAll('#sort button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===s));
  document.querySelectorAll('#pass button').forEach(b=>b.setAttribute('aria-pressed',P.includes(b.dataset.p)));
  document.querySelectorAll('#stat button').forEach(b=>b.setAttribute('aria-pressed',S.includes(b.dataset.o)));
+ document.querySelectorAll('#reg button').forEach(b=>b.setAttribute('aria-pressed',G.includes(b.dataset.r)));
+ const lst=(a,all,f)=>!a.length?'None':a.length===all?'All':a.map(f).join(', ');
+ document.getElementById('v-loc').textContent=document.getElementById('loc').selectedOptions[0].textContent;
+ document.getElementById('v-sort').textContent=s==='d'?'Distance':HZ[+s]+' snow';
+ document.getElementById('v-reg').textContent=lst(G,7,x=>RN[x]);
+ document.getElementById('v-pass').textContent=lst(P,4,x=>x);
+ document.getElementById('v-stat').textContent=lst(S,2,x=>x==='open'?'Open':'Not open');
 };
 const tog=(a,v)=>a.includes(v)?a.filter(x=>x!==v):[...a,v];
-document.querySelectorAll('#sort button').forEach(b=>b.addEventListener('click',()=>{s=b.dataset.s;store('sno.sort',s);draw()}));
-document.querySelectorAll('#pass button').forEach(b=>b.addEventListener('click',()=>{P=tog(P,b.dataset.p);store('sno.pass',P);draw()}));
-document.querySelectorAll('#stat button').forEach(b=>b.addEventListener('click',()=>{S=tog(S,b.dataset.o);store('sno.stat',S);draw()}));
-document.getElementById('loc').addEventListener('change',e=>{loc=e.target.value;store('sno.loc',loc);draw()});
+document.querySelectorAll('#sort button').forEach(b=>b.addEventListener('click',()=>{s=b.dataset.s;store('sno2.sort',s);draw()}));
+document.querySelectorAll('#pass button').forEach(b=>b.addEventListener('click',()=>{P=tog(P,b.dataset.p);store('sno2.pass',P);draw()}));
+document.querySelectorAll('#stat button').forEach(b=>b.addEventListener('click',()=>{S=tog(S,b.dataset.o);store('sno2.stat',S);draw()}));
+document.getElementById('loc').addEventListener('change',e=>{loc=e.target.value;store('sno2.loc',loc);draw()});
+document.querySelectorAll('#reg button').forEach(b=>b.addEventListener('click',()=>{G=tog(G,b.dataset.r);store('sno2.reg',G);draw()}));
 const conds=async()=>{
  try{const c=await(await fetch('conditions.json?'+Date.now())).json();
   R.forEach(r=>{const x=c.resorts[r.n];if(!x)return;r.st=x.status;r.open=x.status==='Open';r.base=x.base;r.lifts=pct(x.lifts);r.runs=pct(x.runs);r.note=x.note;r.meas=x.measured});
