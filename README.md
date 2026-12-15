@@ -1,6 +1,6 @@
 # Winter Resort Snow Ranking
 
-Mobile web app ranking Indy Pass, Powder Alliance, Ikon and Epic resorts in the Pacific Northwest, Idaho, Montana and BC by forecast snow, with a choice of starting city.
+Mobile web app ranking Indy Pass, Powder Alliance, Ikon and Epic resorts across WA, OR, ID, MT, CA, UT, NV, CO, WY, AK, BC and Alberta by forecast snow, with a choice of starting city.
 
 - Forecasts load live from Open-Meteo (free, no key) each time the page opens; a saved snapshot shows if offline.
 - Resort status, base depth, lifts and runs live in `conditions.json` (status, lifts, runs and reported base from OnTheSnow / resort reports; measured depth from NOAA NOHRSC and USDA SNOTEL stations listed per resort under `measured`). A scheduled Claude task refreshes that file at 5:00 AM and 5:00 PM Pacific; `asOf` is the report date.
