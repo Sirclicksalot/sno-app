@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-16T17:27",
+ "asOf": "2026-12-17T05:12",
  "source": "OnTheSnow resort reports",
  "resorts": {
   "Timberline Lodge": {
@@ -9,12 +9,12 @@
    "runs": "4/43",
    "note": null,
    "measured": {
-    "in": 32,
+    "in": 34,
     "station": "Timberline Lodge",
     "src": "NOAA NOHRSC",
     "id": "TIM59_MADIS",
     "elevFt": 5889,
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "region": "Northwest"
    }
   },
@@ -25,12 +25,12 @@
    "runs": "10/87",
    "note": null,
    "measured": {
-    "in": 24,
+    "in": 27,
     "station": "Mt. Hood Meadows Base",
     "src": "NOAA NOHRSC",
     "id": "MHM54_MADIS",
     "elevFt": 5390,
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "region": "Northwest"
    }
   },
@@ -44,10 +44,10 @@
   },
   "Brundage Mountain": {
    "status": "Open",
-   "base": 27,
+   "base": 28,
    "lifts": "6/6",
    "runs": "47/69",
-   "note": "Base 27–39\"",
+   "note": "Base 28–39\"",
    "measured": {
     "in": 35,
     "station": "Brundage Reservoir",
@@ -103,12 +103,12 @@
    "runs": null,
    "note": "20\" in the last 3 days",
    "measured": {
-    "in": 12,
+    "in": 13,
     "station": "White Pass E.S. (near base)",
     "src": "NOAA NOHRSC",
     "id": "WHPW1",
     "elevFt": 4469,
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "region": "Northwest"
    }
   },
@@ -119,12 +119,12 @@
    "runs": null,
    "note": null,
    "measured": {
-    "in": 10,
+    "in": 13,
     "station": "Skibowl Summit",
     "src": "NOAA NOHRSC",
     "id": "GVT50_MADIS",
     "elevFt": 4990,
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "region": "Northwest"
    }
   },
@@ -143,12 +143,12 @@
    "runs": null,
    "note": null,
    "measured": {
-    "in": 16,
+    "in": 17,
     "station": "Red Hill (nearby)",
     "src": "NOAA NOHRSC",
     "id": "REDO3",
     "elevFt": 4416,
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "region": "Northwest"
    }
   },
@@ -182,12 +182,12 @@
    "runs": null,
    "note": null,
    "measured": {
-    "in": 14,
+    "in": 16,
     "station": "Hoodoo Butte",
     "src": "NOAA NOHRSC",
     "id": "HDBTB_MADIS",
     "elevFt": 5052,
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "region": "Northwest"
    }
   },
@@ -226,7 +226,7 @@
     "src": "NOAA NOHRSC",
     "id": "MSR52_MADIS",
     "elevFt": 5213,
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "region": "Northwest"
    }
   },
@@ -276,12 +276,12 @@
    "runs": null,
    "note": null,
    "measured": {
-    "in": 20,
+    "in": 19,
     "station": "Hurricane Ridge",
     "src": "NOAA NOHRSC",
     "id": "HUR53_MADIS",
     "elevFt": 5253,
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "region": "Northwest"
    }
   },
@@ -308,12 +308,12 @@
    "runs": null,
    "note": null,
    "measured": {
-    "in": 8,
+    "in": 7,
     "station": "Muckamuck (about 20 mi north)",
     "src": "NOAA NOHRSC",
     "id": "MUKW1",
     "elevFt": 4462,
-    "date": "2026-12-14",
+    "date": "2026-12-17",
     "region": "Northwest"
    }
   },
@@ -347,12 +347,12 @@
    "runs": "44/85",
    "note": "Base 19–45\"",
    "measured": {
-    "in": 21,
+    "in": 20,
     "station": "Crystal Base",
     "src": "NOAA NOHRSC",
     "id": "CMT46_MADIS",
     "elevFt": 4646,
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "region": "Northwest"
    }
   },
@@ -371,12 +371,12 @@
    "runs": null,
    "note": null,
    "measured": {
-    "in": 24,
+    "in": 26,
     "station": "Alpental Mid-Mountain",
     "src": "NOAA NOHRSC",
     "id": "ALP44_MADIS",
     "elevFt": 4360,
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "region": "Northwest"
    }
   },
@@ -408,7 +408,7 @@
     "src": "NOAA NOHRSC",
     "id": "STS40_MADIS",
     "elevFt": 3980,
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "region": "Northwest"
    }
   },
@@ -451,7 +451,7 @@
    "measured": null
   },
   "Cypress Mountain": {
-   "status": "Opens Dec 17 (projected)",
+   "status": "Opens Dec 18 (projected)",
    "base": null,
    "lifts": null,
    "runs": null,
@@ -890,7 +890,7 @@
   },
   "Alta": {
    "status": "Open",
-   "base": 61,
+   "base": 59,
    "lifts": "5/8",
    "runs": "107/118",
    "note": null,
@@ -907,7 +907,7 @@
    "status": "Open",
    "base": 56,
    "lifts": "8/14",
-   "runs": "96/149",
+   "runs": "116/149",
    "note": null,
    "measured": {
     "in": 40,
@@ -952,7 +952,7 @@
    "status": "Open",
    "base": 29,
    "lifts": "12/32",
-   "runs": "50/209",
+   "runs": "52/209",
    "note": null,
    "measured": {
     "in": 29,
@@ -975,7 +975,7 @@
    "status": "Open",
    "base": 33,
    "lifts": "21/41",
-   "runs": "98/349",
+   "runs": "97/349",
    "note": null,
    "measured": {
     "in": 29,
@@ -1141,7 +1141,7 @@
    "status": "Open",
    "base": 36,
    "lifts": "22/41",
-   "runs": "199/366",
+   "runs": "204/366",
    "note": null,
    "measured": {
     "in": 29,
@@ -1155,9 +1155,9 @@
   },
   "Copper Mountain": {
    "status": "Open",
-   "base": 25,
+   "base": 24,
    "lifts": "13/24",
-   "runs": "34/150",
+   "runs": "41/150",
    "note": null,
    "measured": {
     "in": 13,
@@ -1187,7 +1187,7 @@
   },
   "Steamboat": {
    "status": "Open",
-   "base": 23,
+   "base": 22,
    "lifts": "14/23",
    "runs": "41/184",
    "note": null,
@@ -1219,9 +1219,9 @@
   },
   "Vail": {
    "status": "Open",
-   "base": 30,
-   "lifts": "13/33",
-   "runs": "97/277",
+   "base": 26,
+   "lifts": "15/33",
+   "runs": "113/277",
    "note": null,
    "measured": {
     "in": 24,
@@ -1237,7 +1237,7 @@
    "status": "Open",
    "base": 23,
    "lifts": "13/25",
-   "runs": "34/173",
+   "runs": "36/173",
    "note": null,
    "measured": {
     "in": 12,
@@ -1268,7 +1268,7 @@
    "status": "Open",
    "base": 18,
    "lifts": "14/21",
-   "runs": "34/140",
+   "runs": "36/140",
    "note": null,
    "measured": {
     "in": 21,
@@ -1472,8 +1472,8 @@
   "Fernie": {
    "status": "Open",
    "base": 30,
-   "lifts": "4/10",
-   "runs": "28/145",
+   "lifts": "5/10",
+   "runs": "30/145",
    "note": null,
    "measured": null
   },
@@ -1543,7 +1543,7 @@
   },
   "Nakiska": {
    "status": "Open",
-   "base": 21,
+   "base": 20,
    "lifts": "3/6",
    "runs": "8/75",
    "note": null,
