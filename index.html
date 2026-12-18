@@ -67,7 +67,7 @@ select{font:600 16px Barlow,sans-serif;min-height:44px;padding:0 12px;border-rad
 </div></details>
 <details id="d-reg"><summary><span>Regions</span><b id="v-reg"></b></summary>
 <div class="chips" role="group" aria-label="Filter by region" id="reg">
-<button data-r="nw">Northwest</button><button data-r="ca">California</button><button data-r="ut">Utah</button><button data-r="co">Colorado</button><button data-r="rm">Wyoming &amp; Montana</button><button data-r="ak">Alaska</button><button data-r="cn">Canada</button>
+<button data-r="or">Oregon</button><button data-r="wa">Washington</button><button data-r="id">Idaho</button><button data-r="ca">California</button><button data-r="ut">Utah</button><button data-r="co">Colorado</button><button data-r="rm">Wyoming &amp; Montana</button><button data-r="ak">Alaska</button><button data-r="cn">Canada</button>
 </div></details>
 <details id="d-pass"><summary><span>Passes</span><b id="v-pass"></b></summary>
 <div class="chips" role="group" aria-label="Filter by pass" id="pass">
@@ -129,9 +129,9 @@ const R=D.r.map(r=>({...r,st:'No report',open:false,base:null,lifts:null,runs:nu
 const pct=t=>{if(!t)return null;const[a,b]=t.split('/').map(Number);return b?Math.round(a/b*100):null};
 const store=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const load=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}};
-let s=load('sno2.sort','0'),loc=load('sno2.loc','pdx'),P=load('sno3.pass',['Powder Alliance','Indy']),S=load('sno2.stat',['open']),G=load('sno2.reg',['nw']),h=0;
-const REG={WA:'nw',OR:'nw',ID:'nw',CA:'ca',NV:'ca',UT:'ut',CO:'co',WY:'rm',MT:'rm',AK:'ak',BC:'cn',AB:'cn'};
-const RN={nw:'Northwest',ca:'California',ut:'Utah',co:'Colorado',rm:'Wyoming & Montana',ak:'Alaska',cn:'Canada'};
+let s=load('sno2.sort','0'),loc=load('sno2.loc','pdx'),P=load('sno3.pass',['Powder Alliance','Indy']),S=load('sno2.stat',['open']),G=load('sno3.reg',['or','wa','id']),h=0;
+const REG={WA:'wa',OR:'or',ID:'id',CA:'ca',NV:'ca',UT:'ut',CO:'co',WY:'rm',MT:'rm',AK:'ak',BC:'cn',AB:'cn'};
+const RN={or:'Oregon',wa:'Washington',id:'Idaho',ca:'California',ut:'Utah',co:'Colorado',rm:'Wyoming & Montana',ak:'Alaska',cn:'Canada'};
 if(!O[loc])loc='pdx';
 document.getElementById('loc').value=loc;
 const fmtT=d=>d.toLocaleString('en-US',{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' PST';
@@ -171,7 +171,7 @@ const draw=()=>{
  const lst=(a,all,f)=>!a.length?'None':a.length===all?'All':a.map(f).join(', ');
  document.getElementById('v-loc').textContent=document.getElementById('loc').selectedOptions[0].textContent;
  document.getElementById('v-sort').textContent=s==='d'?'Distance':HZ[+s]+' snow';
- document.getElementById('v-reg').textContent=lst(G,7,x=>RN[x]);
+ document.getElementById('v-reg').textContent=lst(G,9,x=>RN[x]);
  document.getElementById('v-pass').textContent=lst(P,4,x=>x);
  document.getElementById('v-stat').textContent=lst(S,2,x=>x==='open'?'Open':'Not open');
 };
@@ -180,7 +180,7 @@ document.querySelectorAll('#sort button').forEach(b=>b.addEventListener('click',
 document.querySelectorAll('#pass button').forEach(b=>b.addEventListener('click',()=>{P=tog(P,b.dataset.p);store('sno3.pass',P);draw()}));
 document.querySelectorAll('#stat button').forEach(b=>b.addEventListener('click',()=>{S=tog(S,b.dataset.o);store('sno2.stat',S);draw()}));
 document.getElementById('loc').addEventListener('change',e=>{loc=e.target.value;store('sno2.loc',loc);draw()});
-document.querySelectorAll('#reg button').forEach(b=>b.addEventListener('click',()=>{G=tog(G,b.dataset.r);store('sno2.reg',G);draw()}));
+document.querySelectorAll('#reg button').forEach(b=>b.addEventListener('click',()=>{G=tog(G,b.dataset.r);store('sno3.reg',G);draw()}));
 const conds=async()=>{
  try{const c=await(await fetch('conditions.json?'+Date.now())).json();
   R.forEach(r=>{const x=c.resorts[r.n];if(!x)return;r.st=x.status;r.open=x.status==='Open';r.base=x.base;r.lifts=pct(x.lifts);r.runs=pct(x.runs);r.note=x.note;r.meas=x.measured});
