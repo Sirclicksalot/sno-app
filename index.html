@@ -67,7 +67,7 @@ select{font:600 16px Barlow,sans-serif;min-height:44px;padding:0 12px;border-rad
 </div></details>
 <details id="d-reg"><summary><span>Regions</span><b id="v-reg"></b></summary>
 <div class="chips" role="group" aria-label="Filter by region" id="reg">
-<button data-r="or">Oregon</button><button data-r="wa">Washington</button><button data-r="id">Idaho</button><button data-r="ca">California</button><button data-r="ut">Utah</button><button data-r="co">Colorado</button><button data-r="rm">Wyoming &amp; Montana</button><button data-r="ak">Alaska</button><button data-r="cn">Canada</button>
+<button data-r="or">Oregon</button><button data-r="wa">Washington</button><button data-r="id">Idaho</button><button data-r="ca">California</button><button data-r="ut">Utah</button><button data-r="co">Colorado</button><button data-r="wy">Wyoming</button><button data-r="mt">Montana</button><button data-r="ak">Alaska</button><button data-r="bc">British Columbia</button><button data-r="ab">Alberta</button>
 </div></details>
 <details id="d-pass"><summary><span>Passes</span><b id="v-pass"></b></summary>
 <div class="chips" role="group" aria-label="Filter by pass" id="pass">
@@ -130,8 +130,8 @@ const pct=t=>{if(!t)return null;const[a,b]=t.split('/').map(Number);return b?Mat
 const store=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const load=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}};
 let s=load('sno2.sort','0'),loc=load('sno2.loc','pdx'),P=load('sno3.pass',['Powder Alliance','Indy']),S=load('sno2.stat',['open']),G=load('sno3.reg',['or','wa','id']),h=0;
-const REG={WA:'wa',OR:'or',ID:'id',CA:'ca',NV:'ca',UT:'ut',CO:'co',WY:'rm',MT:'rm',AK:'ak',BC:'cn',AB:'cn'};
-const RN={or:'Oregon',wa:'Washington',id:'Idaho',ca:'California',ut:'Utah',co:'Colorado',rm:'Wyoming & Montana',ak:'Alaska',cn:'Canada'};
+const REG={WA:'wa',OR:'or',ID:'id',CA:'ca',NV:'ca',UT:'ut',CO:'co',WY:'wy',MT:'mt',AK:'ak',BC:'bc',AB:'ab'};
+const RN={or:'Oregon',wa:'Washington',id:'Idaho',ca:'California',ut:'Utah',co:'Colorado',wy:'Wyoming',mt:'Montana',ak:'Alaska',bc:'British Columbia',ab:'Alberta'};
 if(!O[loc])loc='pdx';
 document.getElementById('loc').value=loc;
 const fmtT=d=>d.toLocaleString('en-US',{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' PST';
@@ -171,7 +171,7 @@ const draw=()=>{
  const lst=(a,all,f)=>!a.length?'None':a.length===all?'All':a.map(f).join(', ');
  document.getElementById('v-loc').textContent=document.getElementById('loc').selectedOptions[0].textContent;
  document.getElementById('v-sort').textContent=s==='d'?'Distance':HZ[+s]+' snow';
- document.getElementById('v-reg').textContent=lst(G,9,x=>RN[x]);
+ document.getElementById('v-reg').textContent=lst(G,11,x=>RN[x]);
  document.getElementById('v-pass').textContent=lst(P,4,x=>x);
  document.getElementById('v-stat').textContent=lst(S,2,x=>x==='open'?'Open':'Not open');
 };
