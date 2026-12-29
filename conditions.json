@@ -1,11 +1,11 @@
 {
- "asOf": "2026-12-27T17:15",
+ "asOf": "2026-12-29T05:21",
  "source": "OnTheSnow resort reports",
  "resorts": {
   "Timberline Lodge": {
    "status": "Open",
    "base": 74,
-   "lifts": "8/9",
+   "lifts": "9/9",
    "runs": "32/43",
    "note": null,
    "measured": {
@@ -46,8 +46,8 @@
    "status": "Open",
    "base": 37,
    "lifts": "6/6",
-   "runs": "69/69",
-   "note": "Base 37–51\"",
+   "runs": "71/71",
+   "note": "Base 37\u201351\"",
    "measured": {
     "in": 35,
     "station": "Brundage Reservoir",
@@ -83,9 +83,9 @@
   },
   "Bogus Basin": {
    "status": "Open",
-   "base": 27,
+   "base": 29,
    "lifts": "10/10",
-   "runs": "28/92",
+   "runs": "92/92",
    "note": null,
    "measured": {
     "in": 20,
@@ -116,7 +116,7 @@
    "status": "Open",
    "base": 50,
    "lifts": "6/10",
-   "runs": "11/69",
+   "runs": "17/69",
    "note": null,
    "measured": {
     "in": 13,
@@ -162,9 +162,9 @@
   },
   "Silver Mountain": {
    "status": "Open",
-   "base": 47,
+   "base": 44,
    "lifts": "7/7",
-   "runs": "81/81",
+   "runs": "79/81",
    "note": null,
    "measured": {
     "in": 18,
@@ -218,8 +218,8 @@
    "status": "Open",
    "base": 20,
    "lifts": "6/7",
-   "runs": "34/55",
-   "note": "Base 20–36\"; reportedly dropped Indy for 26/27",
+   "runs": "52/55",
+   "note": "Base 20\u201337\"; reportedly dropped Indy for 26/27",
    "measured": {
     "in": 20,
     "station": "Mission Ridge Mid-Mountain",
@@ -235,7 +235,7 @@
    "base": 25,
    "lifts": "5/7",
    "runs": "68/90",
-   "note": "Base 25–46\"",
+   "note": "Base 25\u201346\"",
    "measured": null
   },
   "Montana Snowbowl": {
@@ -243,7 +243,7 @@
    "base": 24,
    "lifts": "0/5",
    "runs": "0/37",
-   "note": "Base 24–46\"",
+   "note": "Base 24\u201346\"",
    "measured": {
     "in": 30,
     "station": "Stuart Mountain (high, near summit)",
@@ -255,9 +255,9 @@
   },
   "Mt. Shasta Ski Park": {
    "status": "Open",
-   "base": 22,
-   "lifts": "6/6",
-   "runs": "13/44",
+   "base": 30,
+   "lifts": "4/6",
+   "runs": "35/44",
    "note": null,
    "measured": {
     "in": 22,
@@ -342,10 +342,10 @@
   },
   "Crystal Mountain": {
    "status": "Open",
-   "base": 52,
+   "base": 55,
    "lifts": "9/11",
    "runs": "81/85",
-   "note": "Base 52–75\"",
+   "note": "Base 55\u201379\"",
    "measured": {
     "in": 20,
     "station": "Crystal Base",
@@ -358,8 +358,8 @@
   },
   "Mt. Bachelor": {
    "status": "Open",
-   "base": 38,
-   "lifts": "9/12",
+   "base": 40,
+   "lifts": "10/12",
    "runs": "79/111",
    "note": null,
    "measured": null
@@ -367,8 +367,8 @@
   "Alpental": {
    "status": "Open",
    "base": 55,
-   "lifts": "4/6",
-   "runs": "10/22",
+   "lifts": null,
+   "runs": null,
    "note": null,
    "measured": {
     "in": 26,
@@ -382,9 +382,9 @@
   },
   "The Summit at Snoqualmie": {
    "status": "Open",
-   "base": 49,
-   "lifts": "11/19",
-   "runs": "64/78",
+   "base": 53,
+   "lifts": "10/19",
+   "runs": "41/78",
    "note": null,
    "measured": {
     "in": 8,
@@ -398,9 +398,9 @@
   },
   "Stevens Pass": {
    "status": "Open",
-   "base": 76,
+   "base": 84,
    "lifts": "14/14",
-   "runs": "48/57",
+   "runs": "49/49",
    "note": null,
    "measured": {
     "in": 30,
@@ -414,10 +414,10 @@
   },
   "Schweitzer": {
    "status": "Open",
-   "base": 38,
-   "lifts": "10/10",
+   "base": 40,
+   "lifts": "9/10",
    "runs": "91/92",
-   "note": "Base 38–56\"",
+   "note": "Base 40\u201359\"",
    "measured": {
     "in": 35,
     "station": "Schweitzer Basin (upper)",
@@ -444,33 +444,33 @@
   },
   "Whistler Blackcomb": {
    "status": "Open",
-   "base": 77,
+   "base": 79,
    "lifts": "22/26",
-   "runs": "222/295",
+   "runs": "258/295",
    "note": null,
    "measured": null
   },
   "Cypress Mountain": {
    "status": "Open",
-   "base": 63,
-   "lifts": "3/6",
-   "runs": "10/61",
+   "base": 73,
+   "lifts": "4/6",
+   "runs": "25/61",
    "note": null,
    "measured": null
   },
   "Red Mountain": {
    "status": "Open",
-   "base": 44,
-   "lifts": "7/8",
+   "base": 47,
+   "lifts": "8/8",
    "runs": "103/111",
    "note": null,
    "measured": null
   },
   "Revelstoke": {
    "status": "Open",
-   "base": 58,
+   "base": 57,
    "lifts": "3/5",
-   "runs": "29/42",
+   "runs": "33/42",
    "note": null,
    "measured": null
   },
@@ -478,13 +478,13 @@
    "status": "Open",
    "base": 32,
    "lifts": "13/13",
-   "runs": "77/144",
+   "runs": "113/144",
    "note": null,
    "measured": null
   },
   "SilverStar": {
    "status": "Open",
-   "base": 35,
+   "base": 37,
    "lifts": "10/10",
    "runs": "127/133",
    "note": null,
@@ -571,7 +571,7 @@
   },
   "Lost Trail Powder Mountain": {
    "status": "Open",
-   "base": 32,
+   "base": 30,
    "lifts": "5/5",
    "runs": "69/69",
    "note": null,
@@ -611,8 +611,8 @@
   },
   "Blacktail Mountain": {
    "status": "Open",
-   "base": 29,
-   "lifts": "3/4",
+   "base": 27,
+   "lifts": "4/4",
    "runs": "27/27",
    "note": null,
    "measured": {
@@ -627,9 +627,9 @@
   },
   "Big Sky": {
    "status": "Open",
-   "base": 46,
+   "base": 44,
    "lifts": null,
-   "runs": "265/320",
+   "runs": "271/320",
    "note": null,
    "measured": {
     "in": 26,
@@ -645,7 +645,7 @@
    "status": "Open",
    "base": 24,
    "lifts": "7/10",
-   "runs": "47/103",
+   "runs": "65/103",
    "note": null,
    "measured": {
     "in": 32,
@@ -677,7 +677,7 @@
    "status": "Open",
    "base": 44,
    "lifts": "7/11",
-   "runs": "64/71",
+   "runs": "71/71",
    "note": null,
    "measured": {
     "in": 38,
@@ -709,15 +709,15 @@
    "status": "Open",
    "base": 19,
    "lifts": "9/14",
-   "runs": "10/59",
+   "runs": "11/59",
    "note": null,
    "measured": null
   },
   "Sierra-at-Tahoe": {
    "status": "Open",
-   "base": 30,
-   "lifts": "7/14",
-   "runs": "42/50",
+   "base": 39,
+   "lifts": "8/14",
+   "runs": "44/50",
    "note": null,
    "measured": {
     "in": 21,
@@ -731,9 +731,9 @@
   },
   "Palisades Tahoe": {
    "status": "Open",
-   "base": 37,
-   "lifts": "15/39",
-   "runs": "116/296",
+   "base": 40,
+   "lifts": "31/39",
+   "runs": "195/296",
    "note": null,
    "measured": {
     "in": 29,
@@ -747,7 +747,7 @@
   },
   "Mammoth Mountain": {
    "status": "Open",
-   "base": 38,
+   "base": 46,
    "lifts": "24/25",
    "runs": "172/180",
    "note": null,
@@ -765,7 +765,7 @@
    "status": "Open",
    "base": 12,
    "lifts": null,
-   "runs": "17/26",
+   "runs": "18/26",
    "note": null,
    "measured": {
     "in": 3,
@@ -803,8 +803,8 @@
   },
   "Heavenly": {
    "status": "Open",
-   "base": 22,
-   "lifts": "23/27",
+   "base": 28,
+   "lifts": "25/27",
    "runs": "86/111",
    "note": null,
    "measured": {
@@ -821,7 +821,7 @@
    "status": "Open",
    "base": 20,
    "lifts": "15/20",
-   "runs": "78/100",
+   "runs": "85/100",
    "note": null,
    "measured": {
     "in": 10,
@@ -835,9 +835,9 @@
   },
   "Kirkwood": {
    "status": "Open",
-   "base": 39,
-   "lifts": "5/13",
-   "runs": "72/84",
+   "base": 51,
+   "lifts": "12/13",
+   "runs": "84/84",
    "note": null,
    "measured": {
     "in": 25,
@@ -889,10 +889,10 @@
    }
   },
   "Alta": {
-   "status": "Open",
-   "base": 61,
-   "lifts": "5/8",
-   "runs": "102/118",
+   "status": "Temporarily closed",
+   "base": 59,
+   "lifts": "0/8",
+   "runs": "0/118",
    "note": null,
    "measured": {
     "in": 41,
@@ -905,9 +905,9 @@
   },
   "Snowbird": {
    "status": "Open",
-   "base": 62,
+   "base": 61,
    "lifts": "14/14",
-   "runs": "136/149",
+   "runs": "140/149",
    "note": null,
    "measured": {
     "in": 40,
@@ -920,7 +920,7 @@
   },
   "Brighton": {
    "status": "Open",
-   "base": 46,
+   "base": 45,
    "lifts": "9/9",
    "runs": null,
    "note": null,
@@ -937,7 +937,7 @@
    "status": "Open",
    "base": 40,
    "lifts": "8/8",
-   "runs": "68/82",
+   "runs": "63/82",
    "note": null,
    "measured": {
     "in": 24,
@@ -950,9 +950,9 @@
   },
   "Deer Valley": {
    "status": "Open",
-   "base": 28,
-   "lifts": "25/32",
-   "runs": "110/209",
+   "base": 26,
+   "lifts": "27/32",
+   "runs": "113/209",
    "note": null,
    "measured": {
     "in": 29,
@@ -967,15 +967,15 @@
    "status": "Open",
    "base": 42,
    "lifts": "13/13",
-   "runs": "102/114",
+   "runs": "111/114",
    "note": null,
    "measured": null
   },
   "Park City": {
    "status": "Open",
-   "base": 36,
-   "lifts": "37/41",
-   "runs": "186/349",
+   "base": 34,
+   "lifts": "38/41",
+   "runs": "207/349",
    "note": null,
    "measured": {
     "in": 29,
@@ -1123,9 +1123,9 @@
   },
   "Arapahoe Basin": {
    "status": "Open",
-   "base": 26,
+   "base": 25,
    "lifts": "6/9",
-   "runs": "16/147",
+   "runs": "15/147",
    "note": null,
    "measured": {
     "in": 21,
@@ -1139,9 +1139,9 @@
   },
   "Aspen Snowmass": {
    "status": "Open",
-   "base": 40,
+   "base": 38,
    "lifts": "32/41",
-   "runs": "296/366",
+   "runs": "299/366",
    "note": null,
    "measured": {
     "in": 29,
@@ -1155,9 +1155,9 @@
   },
   "Copper Mountain": {
    "status": "Open",
-   "base": 28,
+   "base": 26,
    "lifts": "23/24",
-   "runs": "119/150",
+   "runs": "121/150",
    "note": null,
    "measured": {
     "in": 13,
@@ -1173,7 +1173,7 @@
    "status": "Open",
    "base": 20,
    "lifts": "8/10",
-   "runs": "18/63",
+   "runs": "21/63",
    "note": null,
    "measured": {
     "in": 9,
@@ -1187,9 +1187,9 @@
   },
   "Steamboat": {
    "status": "Open",
-   "base": 22,
+   "base": 20,
    "lifts": "20/23",
-   "runs": "104/184",
+   "runs": "110/184",
    "note": null,
    "measured": {
     "in": 23,
@@ -1203,9 +1203,9 @@
   },
   "Winter Park": {
    "status": "Open",
-   "base": 26,
-   "lifts": "20/24",
-   "runs": "74/171",
+   "base": 25,
+   "lifts": "21/24",
+   "runs": "85/171",
    "note": null,
    "measured": {
     "in": 18,
@@ -1219,9 +1219,9 @@
   },
   "Vail": {
    "status": "Open",
-   "base": 29,
-   "lifts": "16/33",
-   "runs": "153/277",
+   "base": 27,
+   "lifts": "19/33",
+   "runs": "193/277",
    "note": null,
    "measured": {
     "in": 24,
@@ -1235,9 +1235,9 @@
   },
   "Beaver Creek": {
    "status": "Open",
-   "base": 25,
+   "base": 23,
    "lifts": "21/25",
-   "runs": "88/173",
+   "runs": "101/173",
    "note": null,
    "measured": {
     "in": 12,
@@ -1251,9 +1251,9 @@
   },
   "Breckenridge": {
    "status": "Open",
-   "base": 21,
-   "lifts": "28/35",
-   "runs": "59/188",
+   "base": 20,
+   "lifts": "29/35",
+   "runs": "62/188",
    "note": null,
    "measured": {
     "in": 19,
@@ -1266,9 +1266,9 @@
   },
   "Keystone": {
    "status": "Open",
-   "base": 20,
-   "lifts": "20/21",
-   "runs": "65/140",
+   "base": 19,
+   "lifts": "21/21",
+   "runs": "80/140",
    "note": null,
    "measured": {
     "in": 21,
@@ -1282,9 +1282,9 @@
   },
   "Crested Butte": {
    "status": "Open",
-   "base": 29,
-   "lifts": "12/15",
-   "runs": "62/165",
+   "base": 27,
+   "lifts": "13/15",
+   "runs": "78/165",
    "note": null,
    "measured": {
     "in": 16,
@@ -1352,9 +1352,9 @@
   },
   "Jackson Hole": {
    "status": "Open",
-   "base": 8,
+   "base": 11,
    "lifts": "13/13",
-   "runs": "108/141",
+   "runs": "120/141",
    "note": null,
    "measured": {
     "in": 34,
@@ -1423,8 +1423,8 @@
   },
   "Alyeska": {
    "status": "Open",
-   "base": 34,
-   "lifts": "6/7",
+   "base": 30,
+   "lifts": "7/7",
    "runs": "42/76",
    "note": null,
    "measured": null
@@ -1465,13 +1465,13 @@
    "status": "Open",
    "base": 17,
    "lifts": "10/11",
-   "runs": "92/144",
+   "runs": "100/144",
    "note": null,
    "measured": null
   },
   "Fernie": {
    "status": "Open",
-   "base": 61,
+   "base": 58,
    "lifts": "9/10",
    "runs": "90/145",
    "note": null,
@@ -1479,7 +1479,7 @@
   },
   "Kicking Horse": {
    "status": "Open",
-   "base": 43,
+   "base": 42,
    "lifts": "4/5",
    "runs": "72/120",
    "note": null,
@@ -1487,7 +1487,7 @@
   },
   "Kimberley": {
    "status": "Open",
-   "base": 27,
+   "base": 28,
    "lifts": "5/5",
    "runs": null,
    "note": null,
@@ -1495,7 +1495,7 @@
   },
   "Castle Mountain": {
    "status": "Open",
-   "base": 59,
+   "base": 48,
    "lifts": "6/7",
    "runs": "103/117",
    "note": null,
@@ -1519,17 +1519,17 @@
   },
   "Banff Sunshine": {
    "status": "Open",
-   "base": 39,
+   "base": 38,
    "lifts": "12/12",
-   "runs": "96/140",
+   "runs": "98/140",
    "note": null,
    "measured": null
   },
   "Lake Louise": {
    "status": "Open",
-   "base": 28,
+   "base": 27,
    "lifts": "13/13",
-   "runs": "99/171",
+   "runs": "106/171",
    "note": null,
    "measured": null
   },
